@@ -7,29 +7,41 @@ on:
 
 jobs:
   build:
-    runs-on: macos-14   # runner nativo Apple Silicon (arm64)
+    runs-on: macos-26   # runner nativo Apple Silicon (arm64)
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Mostrar arquitectura del runner
+      - name: Mostrar entorno del runner
         run: |
           uname -a
+          sw_vers
           arch
+          clang++ --version
+          xcodebuild -version || true
 
       - name: Instalar wxWidgets (Homebrew)
         run: |
-          brew update
           brew install wxwidgets
           wx-config --version
           wx-config --list
+          wx-config --cxxflags
+          wx-config --libs std,aui,stc,richtext,html
 
       - name: Compilar ZinjaI (make mac)
         id: build
         continue-on-error: true
         run: |
           set -o pipefail
-          make mac 2>&1 | tee build.log
+          NCPU=$(sysctl -n hw.ncpu)
+          echo "=== Building src ===" > build.log
+          rc=0
+          make -k -j"$NCPU" -f Makefile.mac -C src 2>&1 | tee -a build.log || rc=1
+          echo "=== Building parser ===" | tee -a build.log
+          make -k -j"$NCPU" -f Makefile.mac -C parser 2>&1 | tee -a build.log || rc=1
+          echo "=== Building src_extras ===" | tee -a build.log
+          make -k -j"$NCPU" -f Makefile.mac -C src_extras 2>&1 | tee -a build.log || rc=1
+          exit $rc
 
       - name: Subir log de compilación (siempre, haya fallado o no)
         if: always()

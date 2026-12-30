@@ -225,9 +225,9 @@ wxString mxReferenceWindow::ProcessHTML (wxString fname, mxReferenceWindow *w) {
 			
 			// arreglar caracteres unicode para compilaciones de wx ansi
 			for(unsigned int i=0;i<str.size();i++) { 
-				if (str[i]=='Â') 
+				if (str[i]=='Ã‚') 
 					str.replace(i,2,"&nbsp;");
-				if (str[i]=='â') 
+				if (str[i]=='Ã¢') 
 					str.replace(i,3,"-");
 			}
 			str.Replace("charset=UTF-8","",false);
@@ -285,8 +285,8 @@ bool mxReferenceWindow::PopulateInitialTree ( ) {
 	if (!fil.Exists()) {
 		mxMessageDialog::mdAns res = 
 			mxMessageDialog(main_window,LANG(CPPREF_NOT_FOUND,""
-								 "No se encontró el archivo indice. Es probable que la\n"
-								 "referencia no está instalada, ya que no se incluye por\n"
+								 "No se encontrÃ³ el archivo indice. Es probable que la\n"
+								 "referencia no estÃ¡ instalada, ya que no se incluye por\n"
 								 "defecto en todas las versiones de ZinjaI.\n\n"
 								 "Si dispone de acceso a internet puede descargarla e\n"
 								 "instalarla como complemento ahora."))

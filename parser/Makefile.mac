@@ -1,22 +1,23 @@
-GCC=gcc
+GCC=clang
 OPTS=-O3 -DZASKAR -Dpanic=printf -Dckfree=free -Dckalloc=malloc -Dckrealloc=realloc -DHAVE_CONFIG_H -Ihyper -Icommon -Imisc -Icpp/cpplib -I.
 OBJS_DIR=../temp/parser/release.mac
-LDFLAGS=-s
+LDFLAGS=
 
 all: ../bin/cbrowser.bin
 
 include Makefile.common
 
+${OBJS}: | ${OBJS_DIR}
+
 ${OBJS_DIR}:
 	mkdir -p ${OBJS_DIR}
 
 ../bin:
-	mkdir ../bin
+	mkdir -p ../bin
 
-../bin/cbrowser.bin: ../bin ${OBJS_DIR} ${OBJS}
+../bin/cbrowser.bin: ${OBJS} | ../bin
 	${GCC} ${OBJS} ${LDFLAGS} -o $@
-
 
 clean:
 	rm -f ../bin/cbrowser.bin
-	rm -f ${OBJS} 
+	rm -f ${OBJS}

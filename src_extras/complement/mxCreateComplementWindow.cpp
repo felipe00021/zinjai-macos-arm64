@@ -40,7 +40,7 @@ enum STEPS_CREATE {STEP_ASKING,STEP_ANALYSING,STEP_BUILDING,STEP_DONE,STEP_ABORT
 // devuelve true si el compresor puede seguir, false si debe abortar
 bool callback_create(wxString message, int progress) {
 	if (message.Len()) create_win->Notify(message);
-	return create_win->GetStep()!=STEP_ABORTING || wxYES!=wxMessageBox(spanish?"緿esea interrumpir el proceso?":"Abort the process?",spanish?"Generaci髇 de Complementos":"Complement Generation",wxYES_NO);
+	return create_win->GetStep()!=STEP_ABORTING || wxYES!=wxMessageBox(spanish?"驴Desea interrumpir el proceso?":"Abort the process?",spanish?"Generaci贸n de Complementos":"Complement Generation",wxYES_NO);
 }
 	
 
@@ -74,7 +74,7 @@ void FindFiles(wxArrayString &array, wxString where, wxString sub, wxArrayString
 }
 	
 mxCreateComplementWindow::mxCreateComplementWindow(wxString in_path, wxString out_fname)
-	: wxFrame(NULL,wxID_ANY,spanish?"Generaci髇 de complementos":"Complement Generation",wxDefaultPosition,wxDefaultSize)
+	: wxFrame(NULL,wxID_ANY,spanish?"Generaci贸n de complementos":"Complement Generation",wxDefaultPosition,wxDefaultSize)
 	, autoclose(false), step(STEP_ASKING)
 {
 	create_win=this;
@@ -92,13 +92,13 @@ mxCreateComplementWindow::mxCreateComplementWindow(wxString in_path, wxString ou
 	folder_sizer->Add(but_folder);
 	sizer->Add(folder_sizer,wxSizerFlags().Proportion(0).Expand().Border(wxALL,5));
 	
-	wxStaticText *stext_en = new wxStaticText(this,wxID_ANY,spanish?"Descripci髇 del complemento (ingles):":"Complement's description (english):");
+	wxStaticText *stext_en = new wxStaticText(this,wxID_ANY,spanish?"Descripci贸n del complemento (ingles):":"Complement's description (english):");
 	sizer->Add(stext_en,wxSizerFlags().Proportion(0).Expand().Border(wxTOP|wxLEFT|wxRIGHT,5));
 	text_en = new wxTextCtrl(this,wxID_ANY,"",wxDefaultPosition,wxDefaultSize,wxTE_MULTILINE|wxTE_WORDWRAP);
 	text_en->SetMinSize(wxSize(400,150));
 	sizer->Add(text_en,wxSizerFlags().Proportion(1).Expand().Border(wxALL,5));
 	
-	wxStaticText *stext_es = new wxStaticText(this,wxID_ANY,spanish?"Descripci髇 del complemento (espa駉l):":"Complement's description (spanish):");
+	wxStaticText *stext_es = new wxStaticText(this,wxID_ANY,spanish?"Descripci贸n del complemento (espa帽ol):":"Complement's description (spanish):");
 	sizer->Add(stext_es,wxSizerFlags().Proportion(0).Expand().Border(wxTOP|wxLEFT|wxRIGHT,5));
 	text_es = new wxTextCtrl(this,wxID_ANY,"",wxDefaultPosition,wxDefaultSize,wxTE_MULTILINE|wxTE_WORDWRAP);
 	text_es->SetMinSize(wxSize(400,150));
@@ -109,19 +109,19 @@ mxCreateComplementWindow::mxCreateComplementWindow(wxString in_path, wxString ou
 	text->Hide();
 	
 	wxBoxSizer *version_sizer = new wxBoxSizer(wxHORIZONTAL);
-	wxStaticText *sversion = new wxStaticText(this,wxID_ANY,spanish?"Versi髇 de ZinjaI requerida: ":"Required ZinjaI version: ");
+	wxStaticText *sversion = new wxStaticText(this,wxID_ANY,spanish?"Versi贸n de ZinjaI requerida: ":"Required ZinjaI version: ");
 	version_sizer->Add(sversion,wxSizerFlags().Center());
 	version = new wxTextCtrl(this,wxID_ANY,"",wxDefaultPosition,wxDefaultSize);
 	version_sizer->Add(version,wxSizerFlags().Proportion(1).Expand());
 	sizer->Add(version_sizer,wxSizerFlags().Proportion(0).Expand().Border(wxALL,5));
 	
-	close = new wxCheckBox(this,wxID_ANY,spanish?"Requiere cerrar ZinjaI durante la instalaci髇":"Requires closing ZinjaI for correct installation");
+	close = new wxCheckBox(this,wxID_ANY,spanish?"Requiere cerrar ZinjaI durante la instalaci贸n":"Requires closing ZinjaI for correct installation");
 	sizer->Add(close,wxSizerFlags().Proportion(0).Expand().Border(wxALL,5));
 	
-	reset = new wxCheckBox(this,wxID_ANY,spanish?"Requiere reiniciar ZinjaI para completar la instalaci髇":"Requires restarting ZinjaI after installation");
+	reset = new wxCheckBox(this,wxID_ANY,spanish?"Requiere reiniciar ZinjaI para completar la instalaci贸n":"Requires restarting ZinjaI after installation");
 	sizer->Add(reset,wxSizerFlags().Proportion(0).Expand().Border(wxALL,5));
 
-	check_details = new wxCheckBox(this,wxID_ANY,spanish?"Mostrar detalles durante la compresi髇":"Show details while generating the zcp file");
+	check_details = new wxCheckBox(this,wxID_ANY,spanish?"Mostrar detalles durante la compresi贸n":"Show details while generating the zcp file");
 	sizer->Add(check_details,wxSizerFlags().Proportion(0).Expand().Border(wxALL,5));
 	
 	
@@ -176,7 +176,7 @@ void mxCreateComplementWindow::OnButtonCreate (wxCommandEvent & evt) {
 	if (step==STEP_DONE) { _return; }
 	if (step==STEP_ASKING) {
 		wxString desc_en=text_en->GetValue(), desc_es=text_es->GetValue();
-		if (!desc_es.Len() && !desc_en.Len()) { wxMessageBox(spanish?"La descripci髇 no debe quedar en blanco.":"You must complete at least one description.");  _return; }
+		if (!desc_es.Len() && !desc_en.Len()) { wxMessageBox(spanish?"La descripci贸n no debe quedar en blanco.":"You must complete at least one description.");  _return; }
 		if (!desc_es.Len()) desc_es=desc_en;
 		else if (!desc_en.Len()) desc_en=desc_es;
 		if (!folder->GetValue().Len()) { wxMessageBox(spanish?"Falta especificar la carpeta de donde tomar los archivos.":"You must specify the origin folder");  _return; }
@@ -191,7 +191,7 @@ void mxCreateComplementWindow::OnButtonCreate (wxCommandEvent & evt) {
 		if (!version->GetValue().Len()) {
 			info.reqver=0;
 		} else if (!version->GetValue().ToLong(&info.reqver)) {
-			wxMessageBox(spanish?"El n鷐ero de versi髇 requerida no es correcto.":"Wrong version number."); 
+			wxMessageBox(spanish?"El n煤mero de versi贸n requerida no es correcto.":"Wrong version number."); 
 			_return;
 		}
 		info.closereq=close->GetValue();
@@ -218,12 +218,12 @@ void mxCreateComplementWindow::OnButtonCreate (wxCommandEvent & evt) {
 
 		step=STEP_BUILDING;
 		if (!CreateZip(callback_create,dest->GetValue(),folder->GetValue(),files)) { 
-			wxMessageBox(spanish?"Ha ocurrido un error durante la compresi髇 (CreateZip).":"There's been a error while creating the complement file (CreateZip)."); 
+			wxMessageBox(spanish?"Ha ocurrido un error durante la compresi贸n (CreateZip).":"There's been a error while creating the complement file (CreateZip)."); 
 			_return;
 		}
 		if (step==STEP_ABORTING) { _return; }
 		
-		Notify(spanish?"Generaci髇 Finalizada.":"Generation completed.");
+		Notify(spanish?"Generaci贸n Finalizada.":"Generation completed.");
 		if (autoclose) Close();
 		step=STEP_DONE; but_create->SetLabel(spanish?"Aceptar":"Ok"); but_cancel->SetLabel(spanish?"Cerrar":"Close"); but_create->Enable();
 	}

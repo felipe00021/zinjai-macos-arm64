@@ -34,20 +34,20 @@ static bool matches(const wxArrayString &array, const wxString &item){
 		map = new char[256];
 		for(int i=0;i<256;i++)
 			map[i] = toupper(char((unsigned int)(i)));
-		map[(unsigned char)('á')] = 'A';
-		map[(unsigned char)('é')] = 'E';
-		map[(unsigned char)('í')] = 'I';
-		map[(unsigned char)('ó')] = 'O';
-		map[(unsigned char)('ú')] = 'U';
-		map[(unsigned char)('ü')] = 'U';
-		map[(unsigned char)('Á')] = 'A';
-		map[(unsigned char)('É')] = 'E';
-		map[(unsigned char)('Í')] = 'I';
-		map[(unsigned char)('Ó')] = 'O';
-		map[(unsigned char)('Ú')] = 'U';
-		map[(unsigned char)('Ü')] = 'U';
-		map[(unsigned char)('ñ')] = 'N';
-		map[(unsigned char)('Ñ')] = 'N';
+		map[(unsigned char)('Ã¡')] = 'A';
+		map[(unsigned char)('Ã©')] = 'E';
+		map[(unsigned char)('Ã­')] = 'I';
+		map[(unsigned char)('Ã³')] = 'O';
+		map[(unsigned char)('Ãº')] = 'U';
+		map[(unsigned char)('Ã¼')] = 'U';
+		map[(unsigned char)('Ã')] = 'A';
+		map[(unsigned char)('Ã‰')] = 'E';
+		map[(unsigned char)('Ã')] = 'I';
+		map[(unsigned char)('Ã“')] = 'O';
+		map[(unsigned char)('Ãš')] = 'U';
+		map[(unsigned char)('Ãœ')] = 'U';
+		map[(unsigned char)('Ã±')] = 'N';
+		map[(unsigned char)('Ã‘')] = 'N';
 	}
 	int li = item.Len(), found = 0;
 	for(unsigned int i=0;i<array.GetCount();i++) { 
@@ -151,7 +151,7 @@ void mxCommandFinderText::OnKey (wxKeyEvent &evt) {
 mxCommandFinderText::mxCommandFinderText (wxWindow * parent) 
 	: wxTextCtrl(parent,wxID_ANY,"",wxDefaultPosition,wxSize(300,-1),wxTE_PROCESS_ENTER), list(parent) 
 {
-	SetToolTip(LANG(FINDCOMMAND_HELP,"Introduzca una o más palabras claves para buscar, y presione Enter para seleccionar un resultado"));
+	SetToolTip(LANG(FINDCOMMAND_HELP,"Introduzca una o mÃ¡s palabras claves para buscar, y presione Enter para seleccionar un resultado"));
 }
 
 void mxCommandFinderList::OnTimer (wxTimerEvent & evt) {

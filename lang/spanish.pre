@@ -9,33 +9,33 @@ Errores
 MAINW_CT_WARNINGS
 Advertencias
 CONFIG_NO_TERMINAL_FOUND
-No se ha encontrado una terminal conocida. Se recomienda instalar\nxterm; luego configure el parametro \"Comando del Terminal\" en la\npestaÒa \"Rutas 1\" del cuadro de \"Preferencias\".
+No se ha encontrado una terminal conocida. Se recomienda instalar\nxterm; luego configure el parametro \"Comando del Terminal\" en la\npesta√±a \"Rutas 1\" del cuadro de \"Preferencias\".
 CONFIG_TERMINAL_WARNING
-La aplicaciÛn terminal que se ha encontrado instalada\nes <{1}>. Algunas versiones de esta terminal pueden generar\nproblemas al intentar ejecutar un programa o proyecto. Si no logra\nejecutar correctamente desde ZinjaI ninguno de los programas/proyectos\nque compile, intente configurar otra terminal desde el cuadro de\n\"Preferencias\". La terminal recomendada es xterm).
+La aplicaci√≥n terminal que se ha encontrado instalada\nes <{1}>. Algunas versiones de esta terminal pueden generar\nproblemas al intentar ejecutar un programa o proyecto. Si no logra\nejecutar correctamente desde ZinjaI ninguno de los programas/proyectos\nque compile, intente configurar otra terminal desde el cuadro de\n\"Preferencias\". La terminal recomendada es xterm).
 CONFIG_TERMINAL
-Terminal de ejecuciÛn
+Terminal de ejecuci√≥n
 CONFIG_COMPILER
 Compilador C++
 CONFIG_COMPILER_NOT_FOUND
-No se ha encontrado un compilador para C++ (g++ o clang). Debe instalarlo\ncon el gestor de paquetes que corresponda a su distribuciÛn\n(apt-get, yum, yast, installpkg, etc.)
+No se ha encontrado un compilador para C++ (g++ o clang). Debe instalarlo\ncon el gestor de paquetes que corresponda a su distribuci√≥n\n(apt-get, yum, yast, installpkg, etc.)
 CONFIG_DEBUGGER
 Depurador
 CONFIG_DEBUGGER_NOT_FOUND
-No se ha encontrado el depurador (gdb). Debe instalarlo con\nel gestor de paquetes que corresponda a su distribuciÛn\n(apt-get, yum, yast, installpkg, etc.)
+No se ha encontrado el depurador (gdb). Debe instalarlo con\nel gestor de paquetes que corresponda a su distribuci√≥n\n(apt-get, yum, yast, installpkg, etc.)
 PROJMNGR_WXFB_NOT_FOUND
-El proyecto utiliza wxFormBuilder, pero este software\nno se encuentra correctamente instalado/configurado en\nsu PC. Si ya se encuentra instalado debe configurar su\nubicaciÛn en el cuadro de \"Preferencias\".
+El proyecto utiliza wxFormBuilder, pero este software\nno se encuentra correctamente instalado/configurado en\nsu PC. Si ya se encuentra instalado debe configurar su\nubicaci√≥n en el cuadro de \"Preferencias\".
 PROJMNGR_REGENERATING_ERROR_2
-La actualizaciÛn autom·tica de estos proyectos\nse deshabilitar· temporalmente.
+La actualizaci√≥n autom√°tica de estos proyectos\nse deshabilitar√° temporalmente.
 GENERAL_WARNING
 Advertencia
 MAINW_DOXYGEN_MISSING
-Doxygen no se encuentra correctamente instalado/configurado\nen su pc. Si ya se encuentra instalado,debe configurar su\nubiciaciÛn en el cuadro de \"Preferencias\".
+Doxygen no se encuentra correctamente instalado/configurado\nen su pc. Si ya se encuentra instalado,debe configurar su\nubiciaci√≥n en el cuadro de \"Preferencias\".
 MAINW_VALGRIND_MISSING
-Valgrind no se encuentra correctamente instalado/configurado\nen su pc. Si ya se encuentra instalado deve configurar su\nubiciacion en la pestaÒa en el cuadro de \"Preferencias\".
+Valgrind no se encuentra correctamente instalado/configurado\nen su pc. Si ya se encuentra instalado deve configurar su\nubiciacion en la pesta√±a en el cuadro de \"Preferencias\".
 MAINW_CPPCHECK_MISSING
-CppCheck no se encuentra correctamente instalado/configurado\nen su pc. Si ya se encuentra instalado debe configurar su\nubiciaciÛn en el cuadro de \"Preferencias\".
+CppCheck no se encuentra correctamente instalado/configurado\nen su pc. Si ya se encuentra instalado debe configurar su\nubiciaci√≥n en el cuadro de \"Preferencias\".
 CONFIG_MAC_DEADKEYS_PROBLEM_QUESTION
-øUtiliza un teclado en espaÒol donde '[' y '{' se ingresan con\nAltGr y las teclas que est·n a la derecha de las teclas 'P' y '—'?\n\nNota: si m·s tarde detecta problemas con estas teclas puede volver\na cambiar esta configuaciÛn desde el cuadro de preferencias.\n
+¬øUtiliza un teclado en espa√±ol donde '[' y '{' se ingresan con\nAltGr y las teclas que est√°n a la derecha de las teclas 'P' y '√ë'?\n\nNota: si m√°s tarde detecta problemas con estas teclas puede volver\na cambiar esta configuaci√≥n desde el cuadro de preferencias.\n
 CONFIG_APTGET_BUILD_ESSENTIAL
 Intentar instalar ahora
 CONFIG_GOTO_PACKAGE_WEBSITE
@@ -43,9 +43,9 @@ Abrir sitio web (<{1}>)
 CONFIG_OPEN_PREFERENCES
 Abrir el cuadro de Preferencias
 CONFIG_APTGET_FAILED
-FallÛ la instalaciÛn autom·tica.
+Fall√≥ la instalaci√≥n autom√°tica.
 CONFIG_ABOUT_TO_APTGET
-A continuaciÛn se intentar· instalar el software faltante en una nueva\nterminal. PodrÌa requerir ingresar la contraseÒa del administrador.\nZinjaI continuar· cuando se cierre dicha terminal.
+A continuaci√≥n se intentar√° instalar el software faltante en una nueva\nterminal. Podr√≠a requerir ingresar la contrase√±a del administrador.\nZinjaI continuar√° cuando se cierre dicha terminal.
 MAINW_CUSTOM_TOOL_UNDEFINED
 Esta herramienta no esta correctamente configurada.\nUtilice el comando \"Configuracion\" del submenu \"Herramientas Personalizadas\" del menu \"Herramientas\".
 GENERAL_ERROR
@@ -61,7 +61,7 @@ Iniciando depuracion...
 GENERA_CONSOLE_CAPTION
 ZinjaI - Consola de Ejecucion
 DEBUG_ERROR_WITH_TERMINAL
-Ha ocurrido un error al iniciar la terminal para la ejecucion.\nCompruebe que el campo \"Comando del terminal\" de la pestaÒa\n\"Rutas 2\" del cuadro de \"Preferencias\" sea correcto.
+Ha ocurrido un error al iniciar la terminal para la ejecucion.\nCompruebe que el campo \"Comando del terminal\" de la pesta√±a\n\"Rutas 2\" del cuadro de \"Preferencias\" sea correcto.
 DEBUG_STATUS_INIT_ERROR
 Error al iniciar depuracion
 DEBUG_ERROR_STATING_GDB
@@ -69,7 +69,7 @@ Ha ocurrido un error al ejecutar el depurador.
 DEBUG_ERROR_STARTING_GDB_LINUX
 Si el depurador (gdb) no se encuentra instalado\nen su systema debe instalarlo con el gestor de\npaquetes que corresponda a su distribucion\n(apt-get, yum, yast, installpkg, etc.)
 DEBUG_SPECIAL_START_FAILED
-Ha ocurrido un error al iniciar la depuraciÛn:
+Ha ocurrido un error al iniciar la depuraci√≥n:
 OSD_LOADING_CORE_DUMP
 Cargando volcado de memoria...
 DEBUG_STATUS_RUNNING
@@ -101,7 +101,7 @@ El programa se interrumpio anormalmente (
 DEBUG_STATUS_TERMINAL_CLOSED
 La terminal del programa ha sido cerrada
 DEBUG_STATUS_PAUSE_UNKNOWN_REASON
-EjecuciÛn interrumpida, causa desconocida.
+Ejecuci√≥n interrumpida, causa desconocida.
 BACKTRACE_NO_INFO
 <<Imposible determinar ubicacion>>
 BACKTRACE_NOT_AVAILABLE
@@ -111,7 +111,7 @@ BACKTRACE_NO_ARGUMENTS
 DEBUG_STATUS_PREFIX
   Depuracion: 
 DEBUG_ERROR_REVERSE
-Ha ocurrido un error al intentar activar esta caracteristica.\nPara utilizarla debe instalar gdb version 7.0 o superior.\nAdem·s, no todas las plataformas soportan este tipo de ejecucion.
+Ha ocurrido un error al intentar activar esta caracteristica.\nPara utilizarla debe instalar gdb version 7.0 o superior.\nAdem√°s, no todas las plataformas soportan este tipo de ejecucion.
 DEBUG_REVERSE_DISABLED
 Solo se puede retroceder la ejecucion hasta el punto en donde la\nejecucion hacia atras fue habilitada. Actualmente esta caracteristica\nno esta habilitada. Utilice el comando \"Habilitar Ejecucion Hacia Atras\"\ndel menu de Depuracion para habilitarla.
 THREADS_NO_THREADS
@@ -121,15 +121,15 @@ THREADS_NO_INFO
 DEBUG_BAD_BREAKPOINT_WARNING
 El depurador no pudo colocar un punto de interrupcion en:
 DEBUG_BAD_BREAKPOINT_WARNING_LOCATION
-Las posibles causas son:\n* Fue colocado en un archivo que no se compila en el proyecto/programa.\n* Fue colocado en una linea que no genera codigo ejecutable (ej: comentario).\n* InformaciÛn de depuraciÛn desactualizada o inexistente. Intente recompilar\n   completamente el programa/proyecto, utilizando el item Limpiar del menu Ejecucion\n   antes de depurar.\n* Espacios o acentos en las rutas de los archivos fuente. Si sus directorios contienen\n   espacios o acentos en sus nombres pruebe renombrarlos o mover el proyecto.
+Las posibles causas son:\n* Fue colocado en un archivo que no se compila en el proyecto/programa.\n* Fue colocado en una linea que no genera codigo ejecutable (ej: comentario).\n* Informaci√≥n de depuraci√≥n desactualizada o inexistente. Intente recompilar\n   completamente el programa/proyecto, utilizando el item Limpiar del menu Ejecucion\n   antes de depurar.\n* Espacios o acentos en las rutas de los archivos fuente. Si sus directorios contienen\n   espacios o acentos en sus nombres pruebe renombrarlos o mover el proyecto.
 DEBUG_BAD_BREAKPOINT_WARNING_CONDITION
-La condiciÛn ingresada no es v·lida.
+La condici√≥n ingresada no es v√°lida.
 DEBUG_NO_SYMBOLS
 El ejecutable que se intenta depurar no contiene informacion de depuracion.\nCompruebe que en las opciones de depuracion este activada la informacion de\ndepuracion, verifique que no este seleccionada la opcion \"stripear el ejecutable\"\nen las opciones de enlazado, y recompile el proyecto si es necesario (Ejecucion->Limpiar\ny luego Ejecucion->Compilar).
 DEBUG_RUN_ANYWAY
 Ejecutar de todas fomas
 PREFERENCES_DEBUG_LOAD_SHARED_LIBS_INFO
-Cargar informaciÛn de depuracion de bibliotecas externas
+Cargar informaci√≥n de depuracion de bibliotecas externas
 PARSERHELP_DEFINED_IN_POST
 en la linea
 PARSERHELP_UNION
@@ -161,11 +161,11 @@ Variables:
 PARSERHELP_NO_OWN_ATTRIBUTE_FOUND
 No se declararon atributos propios.
 PARSERHELP_OWN_METHODS
-MÈtodos propios:
+M√©todos propios:
 PARSERHELP_FUNCTIONS
 Funciones:
 PARSERHELP_NO_OWN_METHOD_FOUND
-No se declararon mÈtodos propios.
+No se declararon m√©todos propios.
 PARSERHELP_DOXY_DESC
 Informacion en comentarios tipo Doxygen:
 PARSERHELP_NO_DOXYGEN
@@ -179,7 +179,7 @@ Destructor
 PARSERHELP_DESTRUCTOR_FROM_CLASS_POST
 de la clase
 PARSERHELP_METHOD_FROM_CLASS_PRE
-MÈtodo
+M√©todo
 PARSERHELP_METHOD_FROM_CLASS_POST
 de la clase
 PARSERHELP_VISIBILITY_PUBLIC
@@ -217,19 +217,19 @@ Definida como:
 PARSERHELP_SYMBOLS_FOUND
 Simbolos encontrados:
 PARSERHELP_NO_RESULTS
-No se encontro ayuda r·pida para la palabra seleccionada: <{1}>
+No se encontro ayuda r√°pida para la palabra seleccionada: <{1}>
 PARSERHELP_GOTO_CPPREFENCE
 Buscar \"<{1}>\" en la referencia C/C++...
 INSPECTION_ERROR_ON_OPERATOR_EVALUATION
-Ha ocurrido un error durante la evaluaciÛn de una o m·s inspecciones.\nPuede deberse a que la evaluaciÛn requiera la ejecuciÛn de cÛdigo (por\nejemplo cuando involucra la sobrecarga de un operador) y esta ejecuciÛn\nse haya interrumpido por un error o por una seÒal. En ese caso, el stack\npuede haber cambiado (ver trazado inverso).\n\nSi el problema persiste, limpie la tabla de inspecciones y reinicie la\ndepuraciÛn.
+Ha ocurrido un error durante la evaluaci√≥n de una o m√°s inspecciones.\nPuede deberse a que la evaluaci√≥n requiera la ejecuci√≥n de c√≥digo (por\nejemplo cuando involucra la sobrecarga de un operador) y esta ejecuci√≥n\nse haya interrumpido por un error o por una se√±al. En ese caso, el stack\npuede haber cambiado (ver trazado inverso).\n\nSi el problema persiste, limpie la tabla de inspecciones y reinicie la\ndepuraci√≥n.
 INSPECTION_MSG_PENDING
-<<< evaluaciÛn pendiente >>>
+<<< evaluaci√≥n pendiente >>>
 INSPECTION_MSG_PENDING_OUT_OF_SCOPE
-<<< fuera de ·mbito >>>
+<<< fuera de √°mbito >>>
 INSPECTION_MSG_ERROR
 <<< error >>>
 CODE_CANNOT_GENERATE_FUNCTION
-No se pudo determinar el prototipo de la funciÛn.
+No se pudo determinar el prototipo de la funci√≥n.
 MENUITEM_FILE
 &Archivo
 MENUITEM_FILE_NEW
@@ -265,13 +265,13 @@ Cerrar &Todo
 MENUITEM_FILE_CLOSE_PROJECT
 Cerrar Pro&yecto
 MENUITEM_FILE_PROJECT_CONFIG
-&ConfiguraciÛn del Proyecto...
+&Configuraci√≥n del Proyecto...
 MENUITEM_FILE_PREFERENCES
 &Preferencias...
 MENUITEM_FILE_EXIT
 &Salir
 MENUITEM_EDIT
-&EdiciÛn
+&Edici√≥n
 MENUITEM_EDIT_UNDO
 &Deshacer
 MENUITEM_EDIT_REDO
@@ -379,7 +379,7 @@ Mostrar &Explorardor de Archivos
 MENUITEM_VIEW_SYMBOLS_TREE
 Mostrar Arbol de &Simbolos
 MENUITEM_VIEW_COMPILER_TREE
-Mostrar Resultados de la &CompilaciÛn
+Mostrar Resultados de la &Compilaci√≥n
 MENUITEM_VIEW_MINIMAP
 Mostrar Mini-&mapa (experimental)
 MENUITEM_VIEW_TOOLBARS
@@ -387,19 +387,19 @@ Barras de herramientas
 MENUITEM_VIEW_TOOLBAR_FILE
 &Mostrar Barra de Herramientas Archivo
 MENUITEM_VIEW_TOOLBAR_EDIT
-&Mostrar Barra de Herramientas EdiciÛn
+&Mostrar Barra de Herramientas Edici√≥n
 MENUITEM_VIEW_TOOLBAR_VIEW
 &Mostrar Barra de Herramientas Ver
 MENUITEM_VIEW_TOOLBAR_FIND
 &Mostrar Barra de Busqueda Rapida
 MENUITEM_VIEW_TOOLBAR_RUN
-&Mostrar Barra de Herramientas EjecuciÛn
+&Mostrar Barra de Herramientas Ejecuci√≥n
 MENUITEM_VIEW_TOOLBAR_TOOLS
 &Mostrar Barra de Herramientas Herramientas
 MENUITEM_VIEW_TOOLBAR_PROJECT
 &Mostrar Barra de Herramientas Proyecto
 MENUITEM_VIEW_TOOLBAR_DEBUG
-&Mostrar Barra de Herramientas DepuraciÛn
+&Mostrar Barra de Herramientas Depuraci√≥n
 MENUITEM_VIEW_TOOLBAR_MISC
 &Mostrar Barra de Herramientas Miscelanea
 MENUITEM_VIEW_TOOLBARS_CONFIG
@@ -409,7 +409,7 @@ MENUITEM_VIEW_PREV_ERROR
 MENUITEM_VIEW_NEXT_ERROR
 &Ir a siguiente error
 MENUITEM_RUN
-E&jecuciÛn
+E&jecuci√≥n
 MENUITEM_RUN_RUN
 &Ejecutar...
 MENUITEM_RUN_OLD
@@ -423,7 +423,7 @@ MENUITEM_RUN_STOP
 MENUITEM_RUN_OPTIONS
 &Opciones...
 MENUITEM_DEBUG
-&DepuraciÛn
+&Depuraci√≥n
 MENUITEM_DEBUG_START
 &Iniciar/Continuar
 MENUITEM_DEBUG_PAUSE
@@ -437,7 +437,7 @@ Step &Over
 MENUITEM_DEBUG_STEP_OUT
 Step O&ut
 MENUITEM_DEBUG_AUTO_STEP
-Repetir Step In/Over Autom·ticamente
+Repetir Step In/Over Autom√°ticamente
 MENUITEM_DEBUG_RUN_UNTIL
 Ejecutar &Hasta el Cursor
 MENUITEM_DEBUG_RETURN
@@ -455,11 +455,11 @@ Panel de In&specciones
 MENUITEM_DEBUG_BACKTRACE
 &Trazado Inverso
 MENUITEM_DEBUG_THREADLIST
-&Hilos de EjecuciÛn
+&Hilos de Ejecuci√≥n
 MENUITEM_DEBUG_SHOW_LOG_PANEL
 &Mostrar mensajes del depurador
 MENUITEM_DEBUG_MORE
-M·s...
+M√°s...
 MENUITEM_DEBUG_ATTACH
 &Adjuntar...
 MENUITEM_DEBUG_TARGET
@@ -469,13 +469,13 @@ Cargar &Volcado de Memoria...
 MENUITEM_SAVE_CORE_DUMP
 Guardar &Volcado de Memoria...
 MENUITEM_DEBUG_ENABLE_INVERSE
-Habilitar EjecuciÛn Hacia Atras
+Habilitar Ejecuci√≥n Hacia Atras
 MENUITEM_DEBUG_INVERSE
 Ejecutar Hacia Atras
 MENUITEM_DEBUG_SET_SIGNALS
-Configurar comportamiento ante seÒales...
+Configurar comportamiento ante se√±ales...
 MENUITEM_DEBUG_SEND_SIGNALS
-Enviar seÒal...
+Enviar se√±al...
 MENUITEM_DEBUG_SHOW_REGISTERS
 Mostrar panel de registros...
 MENUITEM_DEBUG_SHOW_ASM
@@ -489,27 +489,27 @@ MENUITEM_TOOLS
 MENUITEM_TOOLS_DRAW_FLOWCHART
 Dibujar Diagrama de &Flujo...
 MENUITEM_TOOLS_DRAW_CLASS_HIERARCHY
-Dibujar &JerarquÌa de Clases...
+Dibujar &Jerarqu√≠a de Clases...
 MENUITEM_TOOLS_CODE
-&GeneraciÛn de cÛdigo
+&Generaci√≥n de c√≥digo
 MENUITEM_TOOLS_CODE_COPY_FROM_H
-Implementar MÈtodos/Funciones faltantes...
+Implementar M√©todos/Funciones faltantes...
 MENUITEM_TOOLS_CODE_GENERATE_FUNCTION_DEC
-Generar definiciÛn de funciÛn a partir de llamada
+Generar definici√≥n de funci√≥n a partir de llamada
 MENUITEM_TOOLS_CODE_GENERATE_FUNCTION_DEF
-Generar declaraciÛn de funciÛn a partir de llamada
+Generar declaraci√≥n de funci√≥n a partir de llamada
 MENUITEM_TOOLS_CODE_EXTRACT_FUNCTION
-Extraer cÛdigo en nueva funciÛn
+Extraer c√≥digo en nueva funci√≥n
 MENUITEM_TOOLS_CODE_SURROUND_IF
-Rodear selecciÛn con \"if () { ... }\"
+Rodear selecci√≥n con \"if () { ... }\"
 MENUITEM_TOOLS_CODE_SURROUND_WHILE
-Rodear selecciÛn con \"while () { ... }\"
+Rodear selecci√≥n con \"while () { ... }\"
 MENUITEM_TOOLS_CODE_SURROUND_DO
-Rodear selecciÛn con \"do { ... } while();\"
+Rodear selecci√≥n con \"do { ... } while();\"
 MENUITEM_TOOLS_CODE_SURROUND_FOR
-Rodear selecciÛn con \"for () { ... }\"
+Rodear selecci√≥n con \"for () { ... }\"
 MENUITEM_TOOLS_CODE_SURROUND_IFDEF
-Rodear selecciÛn con \"#ifdef ... #endif\"
+Rodear selecci√≥n con \"#ifdef ... #endif\"
 MENUITEM_TOOLS_COMMON_HELP
 A&yuda...
 MENUITEM_TOOLS_COMMENTS
@@ -577,7 +577,7 @@ Medir complejidad (lizard)
 MENUITEM_TOOLS_LIZARD_RUN
 &Analizar ahora...
 MENUITEM_TOOLS_DOXYGEN
-Generar &DocumentaciÛn (doxygen)
+Generar &Documentaci√≥n (doxygen)
 MENUITEM_TOOLS_DOXYGEN_GENERATE
 &Generar...
 MENUITEM_TOOLS_DOXYGEN_CONFIGURE
@@ -585,9 +585,9 @@ MENUITEM_TOOLS_DOXYGEN_CONFIGURE
 MENUITEM_TOOLS_DOXYGEN_VIEW
 &Ver...
 MENUITEM_TOOLS_WXFB
-DiseÒar &Interfaces (wxFormBuilder)
+Dise√±ar &Interfaces (wxFormBuilder)
 MENUITEM_TOOLS_WXFB_CONFIG
-Configurar &IntegraciÛn con wxFormBuilder...
+Configurar &Integraci√≥n con wxFormBuilder...
 MENUITEM_TOOLS_WXFB_NEW_RESOURCE
 &Adjuntar un Nuevo Proyecto wxFB...
 MENUITEM_TOOLS_WXFB_LOAD_RESOURCE
@@ -603,7 +603,7 @@ Referencia &wxWidgets...
 MENUITEM_TOOLS_WXFB_HELP
 A&yuda wxFB...
 MENUITEM_TOOLS_CPPCHECK
-An·lisis Est·tico (cppcheck)
+An√°lisis Est√°tico (cppcheck)
 MENUITEM_TOOLS_CPPCHECK_RUN
 Iniciar...
 MENUITEM_TOOLS_CPPCHECK_CONFIG
@@ -611,7 +611,7 @@ Configurar...
 MENUITEM_TOOLS_CPPCHECK_VIEW
 Mostrar Panel de Resultados
 MENUITEM_TOOLS_GPROF
-Perfil de EjecuciÛn (gprof)
+Perfil de Ejecuci√≥n (gprof)
 MENUITEM_TOOLS_GPROF_ACTIVATE
 Habilitar/Deshabilitar
 MENUITEM_TOOLS_GPROF_LAYOUT
@@ -635,7 +635,7 @@ Eliminar resultados
 MENUITEM_TOOLS_GCOV_RUN_LCOV
 Procesar resultados con lcov...
 MENUITEM_TOOLS_VALGRIND
-An·lisis Din·mico (valgrind)
+An√°lisis Din√°mico (valgrind)
 MENUITEM_TOOLS_VALGRIND_RUN
 Ejecutar...
 MENUITEM_TOOLS_VALGRIND_VIEW
@@ -645,7 +645,7 @@ Desensamblar (objdump)
 MENUITEM_TOOLS_OBJDUMP_DISASM_SELECTION
 Lineas seleccionadas...
 MENUITEM_TOOLS_OBJDUMP_DISASM_FUNCTION
-FunciÛn/MÈtodo actual...
+Funci√≥n/M√©todo actual...
 MENUITEM_TOOLS_CUSTOM_TOOLS
 Herramientas Personalizables
 MENUITEM_TOOLS_CUSTOM_TOOLS_SETTINGS
@@ -685,53 +685,53 @@ Resaltar identificador
 MENUITEM_HIDDEN_FIND_KEYWORD
 Buscar identificador en todos los archivos
 MENUITEM_HIDDEN_MAKE_LOWERCASE
-Pasar a min˙suculas
+Pasar a min√∫suculas
 MENUITEM_HIDDEN_MAKE_UPPERCASE
-Pasar a may˙suculas
+Pasar a may√∫suculas
 MENUITEM_HIDDEN_UPDATE_SYMBOLS
 Actualizar arbol de simbolos
 MENUITEM_HIDDEN_FORCE_AUTOCOMPLETE
 Autocompletar
 MENUITEM_HIDDEN_OPEN_SELECTED
-Abrir archivo seleccionado en el cÛdigo
+Abrir archivo seleccionado en el c√≥digo
 MENUITEM_HIDDEN_RECTANGULAR_EDITION
-Activar ediciÛn rectangular
+Activar edici√≥n rectangular
 MENUITEM_HIDDEN_HIGHLIGHTED_WORD_EDITION
 Editar identificador resaltado
 MENUITEM_HIDDEN_PREV_TAB
-PestaÒa de cÛdigo anterior
+Pesta√±a de c√≥digo anterior
 MENUITEM_HIDDEN_NEXT_TAB
-PestaÒa de cÛdigo siguiente
+Pesta√±a de c√≥digo siguiente
 MENUITEM_HIDDEN_OPEN_H
 Alternar entre .h y .cpp
 MENUITEM_HIDDEN_RUN_CONFIG
-Opciones de compilaciÛn y ejecuciÛn
+Opciones de compilaci√≥n y ejecuci√≥n
 MENUITEM_HIDDEN_WHERE_I_AM
-Mostrar ubicaciÛn y contexto en el cÛdigo
+Mostrar ubicaci√≥n y contexto en el c√≥digo
 MENUITEM_HIDDEN_AUTOCODE_AUTOCOMPLETE
-Autocompletado de autocÛdigos
+Autocompletado de autoc√≥digos
 MENUITEM_HIDDEN_CLOSE_ALL_BUT_ONE
 Cerrar todos los fuentes excepto el actual
 MENUITEM_HIDDEN_FIND_FROM_TOOLBAR
-Ir a la barra de herramienta de b˙squeda
+Ir a la barra de herramienta de b√∫squeda
 MENUITEM_HIDDEN_MACRO_RECORD
-Iniciar/Detener grabaciÛn de macro de teclado
+Iniciar/Detener grabaci√≥n de macro de teclado
 MENUITEM_HIDDEN_MACRO_REPLAY
 Reproducir macro de teclado
 MENUITEM_HIDDEN_HELP_CODE
-Ayuda r·pida
+Ayuda r√°pida
 MENUITEM_HIDDEN_NAVIGATION_HISTORY_PREV
-Historial de navegaciÛn -> ubicaciÛn anterior
+Historial de navegaci√≥n -> ubicaci√≥n anterior
 MENUITEM_HIDDEN_NAVIGATION_HISTORY_NEXT
-Historial de navegaciÛn -> ubicaciÛn siguiente
+Historial de navegaci√≥n -> ubicaci√≥n siguiente
 MENUITEM_HIDDEN_ENABLE_BREAKPOINT
-Habilitar/deshabilitar punto de interrupciÛn
+Habilitar/deshabilitar punto de interrupci√≥n
 MENUITEM_DEBUG_UPDATE_INSPECTIONS
 Actualizar inspecciones
 MENUITEM_TOOLBAR_SETTINGS
 Configurar barras de herramientas...
 MENUITEM_CODETOOLS_POPUP
-Mostrar men˙ de generaciÛn de cÛdigo
+Mostrar men√∫ de generaci√≥n de c√≥digo
 MAINW_PROJECT_FILE_POPUP_PROPERTIES
 Propiedades del archivo...
 MAINW_PROJECT_FILE_POPUP_OPEN_FOLDER
@@ -753,11 +753,11 @@ Compilar este fuente &primero
 MAINW_PROJECT_FILE_POPUP_RECOMPILE
 Recompilar este fuente a&hora
 MAINW_PROJECT_FILE_POPUP_COMPILING_OPTS
-Opciones de compilaciÛn por fuente...
+Opciones de compilaci√≥n por fuente...
 MAINW_PROJECT_FILE_POPUP_READONLY
 Solo lectura
 MAINW_PROJECT_FILE_POPUP_HIDE_SYMBOLS
-Ignorar sÌmbolos en b˙squedas
+Ignorar s√≠mbolos en b√∫squedas
 MAINW_PROJECT_FILE_POPUP_MOVE_TO_SOURCES
 Mover a &Fuentes
 MAINW_PROJECT_FILE_POPUP_MOVE_TO_HEADERS
@@ -765,15 +765,15 @@ Mover a &Cabeceras
 MAINW_PROJECT_FILE_POPUP_MOVE_TO_OTHERS
 Mover a &Otros
 MAINW_OPEN_LAST_COMPILER_OUTPUT
-Abrir ˙ltima salida
+Abrir √∫ltima salida
 MAINW_PROJECT_FILE_POPUP_ADD_MULTI
-&Agregar M˙ltiples Archivos...
+&Agregar M√∫ltiples Archivos...
 MENUITEM_FILE_SET_AS_MASTER
 Ejecutar siempre este fuente
 PREFERENCES_DEBUG_INSPECT_ON_MOUSE_OVER
 Mostrar el valor de una variables al colocar el mouse sobre la misma
 PREFERENCES_DEBUG_RETURN_FOCUS_ON_CONTINUE
-Devolver el foco a la aplicaciÛn en depuraciÛn luego de una pausa
+Devolver el foco a la aplicaci√≥n en depuraci√≥n luego de una pausa
 MAINW_TOOLS_COMBINE_TEMPLATES
 Combinar con otra plantilla...
 MENUITEM_HIDDEN_PROJECT_CUSTOM_TOOL
@@ -781,7 +781,7 @@ Herramienta personalizada de proyecto <{1}>
 CAPTION_TOOLBAR_FILE
 Archivo
 CAPTION_TOOLBAR_EDIT
-EdiciÛn
+Edici√≥n
 CAPTION_TOOLBAR_VIEW
 Ver
 TOOLBAR_CAPTION_FOLD_LEVEL_1
@@ -809,25 +809,25 @@ Desplegar el Tercer Nivel
 TOOLBAR_DESC_UNFOLD_LEVEL_3
 
 CAPTION_TOOLBAR_RUN
-EjecuciÛn
+Ejecuci√≥n
 TOOLBAR_CAPTION_RUN_RUN
 Guardar, compilar y ejecutar...
 CAPTION_TOOLBAR_DEBUG
-DepuraciÛn
+Depuraci√≥n
 CAPTION_TOOLBAR_TOOLS
 Herramientas
 CAPTION_TOOLBAR_MISC
-Miscel·nea
+Miscel√°nea
 CAPTION_TOOLBAR_FIND
-B˙squeda
+B√∫squeda
 CAPTION_TOOLBAR_PROJECT
 Proyecto
 CAPTION_TOOLBAR_STATUS
-Estado de la depuraciÛn
+Estado de la depuraci√≥n
 CAPTION_TOOLBAR_DIFF
 Diff
 MAIN_WINDOW_NO_ICON_SIZE
-El tema de iconos seleccionado no tiene iconos del tamaÒo elegido (<{1}>)\nSe utilizaran los iconos del tamaÒo predeterminado (16x16).\nPara modificarlo utilice el cuadro de Preferencias (menu Archivo).
+El tema de iconos seleccionado no tiene iconos del tama√±o elegido (<{1}>)\nSe utilizaran los iconos del tama√±o predeterminado (16x16).\nPara modificarlo utilice el cuadro de Preferencias (menu Archivo).
 TOOLBAR_FIND_TEXT
 Texto a Buscar
 TOOLBAR_FIND_CAPTION
@@ -855,7 +855,7 @@ Descartar Cambio
 TOOLBAR_DESC_TOOLS_DIFF_DISCARD
 Herramientas -> Comparar Archivos -> Descartar Cambio
 TOOLBAR_CAPTION_TOOLS_DIFF_CLEAR
-Borrar Marcas de ComparaciÛn
+Borrar Marcas de Comparaci√≥n
 TOOLBAR_DESC_TOOLS_DIFF_CLEAR
 Herramientas -> Comparar Archivos -> Borrar Marcas
 TOOLBAR_CAPTION_TOOLS_CUSTOM_TOOL
@@ -889,9 +889,9 @@ OSD_LOADING_PROJECT_POST
 PROJMNGR_OPENING
 Abriendo
 PROJMNGR_CHANGE_PROFILE_OPENNING
-Parece que esta abriendo un proyecto que tiene seleccionado un perfil\nde compilaciÛn y ejecuciÛn para otro sistema operativo: \"<{1}>\"\n\nøDesea cambiar el perfil activo por \"<{2}>\"?
+Parece que esta abriendo un proyecto que tiene seleccionado un perfil\nde compilaci√≥n y ejecuci√≥n para otro sistema operativo: \"<{1}>\"\n\n¬øDesea cambiar el perfil activo por \"<{2}>\"?
 PROJMNGR_CHANGE_PROFILE_OPENNING_CAPTION
-Perfil de CompilaciÛn y EjecuciÛn
+Perfil de Compilaci√≥n y Ejecuci√≥n
 PROJMNGR_CHANGE_PROFILE_OPENNING_CHECK
 Seleccionar otro perfil de la lista
 PROJMNGR_CHANGE_PROFILE_OPENNING_CHOICE
@@ -899,23 +899,23 @@ Seleccione el perfil a activar
 PROJECT_REQUIRES_NEWER_ZINJAI
 El proyecto que esta abriendo requiere una version superior de ZinjaI\na la instalada actualmente para cargar todas las opciones de proyecto\ncorrectamente. El proyecto se abrira de todas formas, pero podria encontrar\nproblemas posteriormente.\n
 PROJECT_MINGW_CC_PROBLEM_DESC
-El proyecto que est· abriendo fue guardado con una versiÛn de ZinjaI que utilizaba\nversiones ahora desactualizadas de las herramientas de compilaciÛn (mingw). Los\narchivos compilados con esas herramientas no ser·n compatibles con los que se\ncompilen con la nueva versiÛn disponible. Si utiliza el compilador por defecto\ndeber· recompilar todo el proyecto. øDesea eliminar ahora los objetos compilados\npara forzar la recompilaciÛn del proyecto antes de la prÛxima ejecuciÛn?\n\nNota: si su proyecto utiliza bibliotecas no provistas con ZinjaI, probablemente deba\nobtener adem·s nuevas versiones de las mismas. En caso de no hacerlo, su programa\npodrÌa finalizar anormalmente al intentar ejecutarlo.
+El proyecto que est√° abriendo fue guardado con una versi√≥n de ZinjaI que utilizaba\nversiones ahora desactualizadas de las herramientas de compilaci√≥n (mingw). Los\narchivos compilados con esas herramientas no ser√°n compatibles con los que se\ncompilen con la nueva versi√≥n disponible. Si utiliza el compilador por defecto\ndeber√° recompilar todo el proyecto. ¬øDesea eliminar ahora los objetos compilados\npara forzar la recompilaci√≥n del proyecto antes de la pr√≥xima ejecuci√≥n?\n\nNota: si su proyecto utiliza bibliotecas no provistas con ZinjaI, probablemente deba\nobtener adem√°s nuevas versiones de las mismas. En caso de no hacerlo, su programa\npodr√≠a finalizar anormalmente al intentar ejecutarlo.
 PROJECT_MINGW_CC_PROBLEM_MORE
-Mostrar informaciÛn (web)...
+Mostrar informaci√≥n (web)...
 PROJECT_ERROR_DUPLICATE_OBJ
 Los archivos \"<{1}>\" y \"<{2}>\" generan el mismo objeto.
 PROJMNGR_CONFIRM_REPLACE
 Ya existe un archivo con ese nombre. Desea Reemplazarlo?
 PROJMNGR_CONFIRM_DETACH_ALSO
-øDesea quitar tambien el archivo \"<{1}>\" del proyecto?
+¬øDesea quitar tambien el archivo \"<{1}>\" del proyecto?
 PROJMNGR_DELETE_FROM_DISK
 Eliminar el archivo del disco
 PROJMNGR_CONFIRM_DETACH_FILE
-øDesea quitar el archivo del proyecto?
+¬øDesea quitar el archivo del proyecto?
 PROJMNGR_FUTURE_SOURCE
-El fuente <{1}> tenia fecha de modificaciÛn en el futuro. Se reemplazÛ por la fecha actual.
+El fuente <{1}> tenia fecha de modificaci√≥n en el futuro. Se reemplaz√≥ por la fecha actual.
 PROJMNGR_FUTURE_OBJECT
-El objeto <{1}> tenia fecha de modificaciÛn en el futuro. Se recompilara el fuente.
+El objeto <{1}> tenia fecha de modificaci√≥n en el futuro. Se recompilara el fuente.
 PROJMNGR_NO_LIB_FOR_THAT_SOURCE
 El fuente \"<{1}>\" no esta asociado a ninguna biblioteca.
 PROJMNGR_LIB_WITHOUT_SOURCES
@@ -933,15 +933,15 @@ Ejecutando
 PROJMNGR_LINKING
 Enlazando \"
 PROJMNGR_STRIPING
-Extrayendo informaciÛn de depuraciÛn de \"<{1}>\" - paso <{2}> de 3...
+Extrayendo informaci√≥n de depuraci√≥n de \"<{1}>\" - paso <{2}> de 3...
 PROJMNGR_RUNNING_NO_EXE
-Este proyecto no puede ejecutarse porque est· configurado\npara generar solo bibliotecas.
+Este proyecto no puede ejecutarse porque est√° configurado\npara generar solo bibliotecas.
 GENERAL_RUNNING_DOTS
 Ejecutando...
 PROJMNGR_REGENERATING_WXFB
 Regenerando proyecto wxFormBuilder...
 PROJMNGR_REGENERATING_ERROR_1
-No se pudo actualizar autom·ticamente el cÛdigo generado a partir de:\n<{1}>
+No se pudo actualizar autom√°ticamente el c√≥digo generado a partir de:\n<{1}>
 PROJMNGR_REGENERATING_ERROR_4
 (probablemente no se pueda escribir en la carpeta de proyecto).
 OSD_GENERATING_GRAPH
@@ -955,7 +955,7 @@ PROJMNGR_PROJECT_GRAPH_SYMBOLS
 PROJMNGR_PROJECT_GRAPH_TITLE
 Grafo de Proyecto
 WXFB_ASK_BEFORE_AUTO_DELETING
-ZinjaI ha detectado que la clase <{1}> hereda de\notra clase anteriormente autogenerada por wxFormBuilder\n(<{2}>) que ha sido eliminada en el diseÒador.\nøDesea eliminar los fuentes correspondiente a dicha clase?\nLos fuentes son: <{3}>\n\nAdvertencia: debe estar seguro de que no contienen definiciones ajenas\na dicha clase, y de que la clase base no ha sido solo renombrada.
+ZinjaI ha detectado que la clase <{1}> hereda de\notra clase anteriormente autogenerada por wxFormBuilder\n(<{2}>) que ha sido eliminada en el dise√±ador.\n¬øDesea eliminar los fuentes correspondiente a dicha clase?\nLos fuentes son: <{3}>\n\nAdvertencia: debe estar seguro de que no contienen definiciones ajenas\na dicha clase, y de que la clase base no ha sido solo renombrada.
 PROJECT_DIRNOTFOUND_CREATE
 El directorio \"<{1}>\" no existe. Desea crearlo?
 PROJECT_CANT_CREATE_DIR
@@ -963,17 +963,17 @@ No se pudo crear el directorio.
 PROJECT_INVALID_CLASS_NAME
 El nombre de la clase no puede incluir ni espacios ni operadores
 PROJECT_WXFB_NEWFILE_EXISTS
-Ya existe un archivo con ese nombre. øDesea reemplazarlo?
+Ya existe un archivo con ese nombre. ¬øDesea reemplazarlo?
 OPENSHARED_ERROR_GETTING_SOURCE
 Ha ocurrido un error al intentar obtener el fuente.\nPruebe actualizar la lista de fuentes compartidos.
 ERRORRECOVERY_OOPS_MESSAGE
 Ha ocurrido un error grave y ZinjaI se cerrara.\nPor suerte, se han podido guardar todos sus\narchivos y proyectos para recuperarlos la\nproxima vez que inicie el entorno.
 CAPTION_COMPILER_OUTPUT
-Resultados de la CompilaciÛn
+Resultados de la Compilaci√≥n
 MAINW_AUTOHIDE_COMPILER
 Compilador
 CAPTION_QUIKHELP
-B˙squeda/Ayuda Rapida
+B√∫squeda/Ayuda Rapida
 MAINW_AUTOHIDE_QUICKHELP
 Ayuda/Busqueda
 CAPTION_DEBUGGER_LOG
@@ -981,7 +981,7 @@ Mensajes del Depurador
 MAINW_AUTOHIDE_DEBUG_LOG
 Log Depurador
 CAPTION_THREADLIST
-Hilos de EjecuciÛn
+Hilos de Ejecuci√≥n
 MAINW_AUTOHIDE_THREADS
 Hilos
 CAPTION_BACKTRACE
@@ -1025,7 +1025,7 @@ Directorio de trabajo
 BACKTRACE_LEVEL
 Nivel
 BACKTRACE_FUNCTION
-FunciÛn
+Funci√≥n
 BACKTRACE_FILE
 Archivo
 BACKTRACE_LINE
@@ -1047,7 +1047,7 @@ BACKTRACE_GOTO_POST
 BACKTRACE_BLACKLIST_THIS_FILE
 Evitar detenerse este fuente (para step in)
 BACKTRACE_BLACKLIST_THIS_FUNCTION
-Evitar detenerse esta funciÛn (para step in)
+Evitar detenerse esta funci√≥n (para step in)
 BACKTRACE_INSPECT_ARGS
 Inspeccionar Argumentos
 BACKTRACE_EXPLORE_ARGS
@@ -1113,7 +1113,7 @@ Conteo
 BREAKLIST_CONDITION
 Condicion
 BREAKOPTS_ANNTOATION
-AnotaciÛn
+Anotaci√≥n
 BREAKLIST_CLOSE
 &Cerrar
 BREAKLIST_GO_TO
@@ -1159,7 +1159,7 @@ veces
 BREAKOPTS_CONDITION
 Condicion
 BREAKOPTS_ACTION
-AcciÛn
+Acci√≥n
 BREAKTOPS_ACTIONS_ALWAYS
 Detener siempre
 BREAKTOPS_ACTIONS_ONCE
@@ -1171,9 +1171,9 @@ Error al colocar breakpoint
 BREAKOPTS_INVALID_CONDITION
 La condicion actual no es valida
 BREAKOPTS_ERROR_SETTING_CONDITION
-La condiciÛn ingresada no es correcta.\nøColocar el punto de control incondicionalmente?.
+La condici√≥n ingresada no es correcta.\n¬øColocar el punto de control incondicionalmente?.
 BYSRCOPTS_CAPTION
-Opciones de compilaciÛn por fuente
+Opciones de compilaci√≥n por fuente
 BYSRCOPTS_FILTER
 Filtrar
 BYSRCOPTS_OBJECT_FILE
@@ -1183,7 +1183,7 @@ Aplicar cambios
 BYSRCOPTS_FROM_PROFILE
 Tomar desde el perfil
 PROJECTCONFIG_COMPILING_EXTRA_ARGS
-Parametros extra para la compilaciÛn
+Parametros extra para la compilaci√≥n
 PROJECTCONFIG_COMPILING_MACROS
 Macros a definir
 PROJECTCONFIG_COMPILING_EXTRA_PATHS
@@ -1193,11 +1193,11 @@ Estandar
 PROJECTCONFIG_COMPILING_WARNINGS
 Nivel de advertencias
 PROJECTCONFIG_COMPILING_DEBUG
-Informacion de depuraciÛn
+Informacion de depuraci√≥n
 PROJECTCONFIG_COMPILING_OPTIM
-Nivel de optimizaciÛn
+Nivel de optimizaci√≥n
 BYSRCOPTS_ADDITIONAL_ARGS
-Argumentos de compilaciÛn adicionales
+Argumentos de compilaci√≥n adicionales
 BYSRCOPT_ALL_PROFILES
 <<todos los perfiles>>
 BYSRCOPT_PROFILE
@@ -1229,7 +1229,7 @@ Negrita
 COLOURS_ZOOM
 Zoom
 COLORS_HELP
-Puede ingresar los colores con formato HTML o utilizando el boton de los tres punto para inciar un selector grafico. El formato html es \"#ABCDEF\" donde AB, CD y EF son los valores en notaciÛn hexadecimal para R, G y B.
+Puede ingresar los colores con formato HTML o utilizando el boton de los tres punto para inciar un selector grafico. El formato html es \"#ABCDEF\" donde AB, CD y EF son los valores en notaci√≥n hexadecimal para R, G y B.
 COLORS_ID_DEFAULT
 Texto por defecto
 COLORS_ID_IDENTIFIER
@@ -1293,7 +1293,7 @@ Guardar
 FINDCOMMAND_CAPTION
 Buscar comando
 FINDCOMMAND_HELP
-Introduzca una o m·s palabras claves para buscar, y presione Enter para seleccionar un resultado
+Introduzca una o m√°s palabras claves para buscar, y presione Enter para seleccionar un resultado
 GENERAL_CLOSE_BUTTON
 &Cerrar
 COMPILECONF_COMPILER_ARGS
@@ -1313,27 +1313,27 @@ valores por defecto
 COMPILECONF_POPUP_COPY_FROM_TEMPLATE
 copiar de plantilla...
 GENERAL_PREPARING_BUILDING
-Preparando compilaciÛn...
+Preparando compilaci√≥n...
 MAINW_COMPILATION_INTERRUPTED
-CompilaciÛn interrumpida.
+Compilaci√≥n interrumpida.
 MAINW_BINARY_ALREADY_UPDATED
 El binario ya esta actualizado
 MAINW_COMPILER_OUTPUT_PARSING_ERROR
 ZinjaI ha intentado reacomodar la salida del compilador de forma incorrecta.\nPuede que algun error no se muestre correctamente en el arbol. Para ver la salida\ncompleta haga click con el boton derecho del raton en cualquier elemento del arbol\ny seleccione \"abrir ultima salida\". Para contribuir al desarrollo de ZinjaI puede\nenviar esta salida, o el codigo que la ocasiono a zaskar_84@yahoo.com.ar
 MAINW_COMPILING_DONE_SECONDS
-CompilaciÛn finalizada ( tiempo transcurrido: <{1}> segundos ).
+Compilaci√≥n finalizada ( tiempo transcurrido: <{1}> segundos ).
 MAINW_COMPILING_DONE_ONE_MINUTE
-CompilaciÛn finalizada ( tiempo transcurrido: un minuto y <{1}> segundos ).
+Compilaci√≥n finalizada ( tiempo transcurrido: un minuto y <{1}> segundos ).
 MAINW_COMPILING_DONE_MINUTES_AND_SECONDS
-CompilaciÛn finalizada ( tiempo transcurrido: <{1}> minutos y <{2}> segundos ).
+Compilaci√≥n finalizada ( tiempo transcurrido: <{1}> minutos y <{2}> segundos ).
 MAINW_COMPILING_DONE
-CompilaciÛn finalizada.
+Compilaci√≥n finalizada.
 MAINW_COMPILATION_CUSTOM_STEP_ERROR
-Error al ejecutar paso de compilaciÛn personalizado: 
+Error al ejecutar paso de compilaci√≥n personalizado: 
 MAINW_COMPILING_DOTS
 Compilando...
 MAINW_WARNING_NO_EXCUTABLE_PERMISSION
-El binario no tiene permisos de ejecuciÛn.
+El binario no tiene permisos de ejecuci√≥n.
 MAINW_WARNING_EXCUTABLE_PERMISSION_CHANGED
 Se cambiaron los permisos del binario (chmod a+x).
 COMP_ARG_ADD_ARGS
@@ -1343,7 +1343,7 @@ Tambien en bibliotecas
 COMP_ARG_RECOMPILE
 Recompilar todo
 COMPLEMENTS_CAPTION
-InstalaciÛn de Complementos
+Instalaci√≥n de Complementos
 COMPLEMENTS_DOWNLOAD
 &Descargar...
 COMPLEMENTS_INSTALL
@@ -1351,13 +1351,13 @@ COMPLEMENTS_INSTALL
 COMPLEMENTS_INSTRUCCIONS_INSTALL
 Si ya ha descargado el archivo del\ncomplemento (archivo .zcp):
 COMPLEMENTS_INSTRUCCIONS_DOWNLOAD
-Si a˙n no descargÛ dicho archivo:
+Si a√∫n no descarg√≥ dicho archivo:
 COMPLEMENTS_SUDO_WARNING
-ZinjaI est· instalado en un directorio para el cual su usuario no\ntiene permisos de escritura. Se le solicitar· confirmaciÛn y/o contraseÒa\nde root/administrador para continuar con la instalaciÛn. øContinuar?
+ZinjaI est√° instalado en un directorio para el cual su usuario no\ntiene permisos de escritura. Se le solicitar√° confirmaci√≥n y/o contrase√±a\nde root/administrador para continuar con la instalaci√≥n. ¬øContinuar?
 CPPCHECK_CONFIG_CAPTION
-ConfiguraciÛn de CppCheck
+Configuraci√≥n de CppCheck
 CPPCHECK_COPY_FROM_CONFIG
-Copiar configuraciÛn (macros definidas) de las opciones del proyecto
+Copiar configuraci√≥n (macros definidas) de las opciones del proyecto
 CPPCHECK_CONFIG_D
   Configuraciones a verificar
 CPPCHECK_CONFIG_U
@@ -1367,7 +1367,7 @@ Verificaciones adicionales
 CPPCHECK_PLATFORM
 Verificaciones especificas de una plataforma
 CPPCHECK_STANDARD
-Verificaciones especificas de un est·ndar
+Verificaciones especificas de un est√°ndar
 CPPCHECK_SUPPRESS_IDS
 Supresiones
 CPPCHECK_SUPPRESS_FILE
@@ -1375,9 +1375,9 @@ Archivo con lista de supresiones
 CPPCHECK_INLINE_SUPPR
 Habilitar supresiones inline
 CPPCHECK_PARALLELIZE
-Paralelizar ejecuciÛn
+Paralelizar ejecuci√≥n
 CPPCHECK_SAVE
-Guardar esta configuraciÛn con el proyecto
+Guardar esta configuraci√≥n con el proyecto
 CPPCHECK_SOURCES_IN
 Files to analize
 CPPCHECK_SOURCES_OUT
@@ -1399,7 +1399,7 @@ Comando
 CUSTOM_TOOLS_WORKDIR
 Directorio de trabajo
 CUSTOM_TOOLS_PRE
-AcciÛn antes de ejecutar
+Acci√≥n antes de ejecutar
 CUSTOM_TOOLS_PRE_NONE
 Ninguna
 CUSTOM_TOOLS_PRE_SAVE_ONE
@@ -1411,7 +1411,7 @@ Guardar todo el proyecto
 CUSTOM_TOOLS_PRE_COMPILE
 Compilar el programa/proyecto
 CUSTOM_TOOLS_ASYNC_EXEC
-EjecuciÛn asÌncrona
+Ejecuci√≥n as√≠ncrona
 CUSTOM_TOOLS_OUTPUT
 Salidas (std y err)
 CUSTOM_TOOLS_OUTPUT_HIDDEN
@@ -1423,7 +1423,7 @@ En terminal (esperar tecla)
 CUSTOM_TOOLS_OUTPUT_DIALOG
 En cuadro de dialogo
 CUSTOM_TOOLS_POST
-AcciÛn luego de ejecutar:
+Acci√≥n luego de ejecutar:
 CUSTOM_TOOLS_POST_NONE
 Ninguna
 CUSTOM_TOOLS_POST_RELOAD_ONE
@@ -1439,7 +1439,7 @@ Mostrar en la barra de herramientas
 CUSTOM_TOOLS_TEST
 &Ejecutar
 CUSTOM_TOOLS_SHOW_TOOLBAR
-La barra de herramientas \"Herramientas\" no esta visible.\nøDesea activarla para ver los controles personalizados?
+La barra de herramientas \"Herramientas\" no esta visible.\n¬øDesea activarla para ver los controles personalizados?
 DIFF_CAPTION
 Comparar archivos
 DIFF_COMPARE
@@ -1465,17 +1465,17 @@ Los archivos son iguales
 DOXYCONF_CAPTION
 Configuracion Doxygen
 DOXYCONF_BASIC_OPTIONS
-Opciones B·sicas
+Opciones B√°sicas
 DOXYCONF_MORE_OPTIONS
-M·s Opciones
+M√°s Opciones
 DOXYCONF_EXTRA_TAB
 Campos Adicionales
 DOXYCONF_LANG_ES
-EspaÒol
+Espa√±ol
 DOXYCONF_PROJECT_NAME
 Nombre del Proyecto
 DOXYCONF_PROJECT_VER
-VersiÛn del proyecto
+Versi√≥n del proyecto
 DOXYCONF_DEST_DIR
 Directorio destino
 DOXYCONF_WICH_FILES
@@ -1495,7 +1495,7 @@ Archivos a excluir al procesar
 DOXYCONF_SAVE_WITH_PROJECT
 Guardar con el proyecto
 DOXYCONF_EXTRA_LABEL
-El texto de este campo se agregar· sin cambios en el\nDoxyfile. Puede utilizarlo para definir par·metros\nno contemplados en este cuadro de di·logo.
+El texto de este campo se agregar√° sin cambios en el\nDoxyfile. Puede utilizarlo para definir par√°metros\nno contemplados en este cuadro de di√°logo.
 DOXYCONF_LANG
 Idioma
 DOXYCONF_LANG_EN
@@ -1505,21 +1505,21 @@ Directorio base
 DOXYCONF_ENABLE_PREPROC
 Habilitar preprocesado
 DOXYCONF_EXTRA_PRIVATE
-Incluir mÈtodos/atributos privados
+Incluir m√©todos/atributos privados
 DOXYCONF_EXTRA_STATIC
 Incluir funciones/variables static
 DOXYCONF_ONLY_DOC_ENTITIES
 Extraer solo las entidades documentadas
 DOXYCONF_GENERATE_LATEX
-Generar documentaciÛn Latex
+Generar documentaci√≥n Latex
 DOXYCONF_GENERATE_HTML
-Generar documentaciÛn HTML
+Generar documentaci√≥n HTML
 DOXYCONF_SHOW_NAV_TREE
-Mostrar arbol de navegaciÛn (para doc HTML)
+Mostrar arbol de navegaci√≥n (para doc HTML)
 DOXYCONF_INCLUDE_SEARCH_ENGINE
-Incluir motor de b˙squedas (para doc HTML)
+Incluir motor de b√∫squedas (para doc HTML)
 DOXYCONF_USE_IN_QUICKHELP
-Utilizar en ayuda r·pida
+Utilizar en ayuda r√°pida
 DRAWCLASSES_CAPTION
 Dibujar relaciones entre clases
 DRAWCLASSES_RELATED_NONE
@@ -1575,7 +1575,7 @@ No se encontraron clases para las condiciones seleccionadas.
 DRAW_CLASSES_SAVE
 Guardar grafo
 DRAW_CLASSES_TITLE
-JerarquÌa de Clases
+Jerarqu√≠a de Clases
 ENUMEDITOR_MOVE_UP
 Mover Arriba
 ENUMEDITOR_MOVE_DOWN
@@ -1629,9 +1629,9 @@ EXEINFO_STRIP
 EXEINFO_LOCATION
 Ubicacion
 EXEINFO_SIZE
-TamaÒo
+Tama√±o
 EXEINFO_LAST_MOD_DATE
-Fecha ˙ltima modifiaciÛn
+Fecha √∫ltima modifiaci√≥n
 EXEINFO_IS_OPEN
 Abierto
 EXEINFO_YES
@@ -1655,7 +1655,7 @@ Archivo objeto
 EXEINFO_READONLY
 Solo lectura
 EXEINFO_IGNORE_SYMBOLS
-Ignorar sÌmbolos en b˙squedas
+Ignorar s√≠mbolos en b√∫squedas
 EXEINFO_MODIFIED
 Modificado
 EXEINFO_UPDATED
@@ -1665,7 +1665,7 @@ No se puede determinar el tipo mientras el parser esta analizando fuentes
 EXEINFO_FILE_TYPE
 Tipo de Archivo
 EXTRASTEP_CAPTION
-Paso de CompilaciÛn Personalizado
+Paso de Compilaci√≥n Personalizado
 EXTRASTEP_NAME
 Nombre
 EXTRASTEP_COMMAND
@@ -1731,7 +1731,7 @@ Todos los Archivos del Proyecto
 FIND_FIND_SCOPE
 Buscar en
 FIND_CLOSE_AFTER_FIND
-Cerrar este dialogo despuÈs de encontrar
+Cerrar este dialogo despu√©s de encontrar
 FIND_REPLACE
 Reemplazar
 FIND_REPLACE_ALL
@@ -1775,7 +1775,7 @@ demasiados resultados, solo se muestran los primeros 500
 FIND_LINE
 linea
 GDBASM_STEP_MODE
-Avanzar paso a paso por instrucciÛn de m·quina (para Step In y Step Over)
+Avanzar paso a paso por instrucci√≥n de m√°quina (para Step In y Step Over)
 HELPW_TOGGLE_TREE
 Mostrar/Ocultar Indice
 HELPW_INDEX
@@ -1819,7 +1819,7 @@ Ayuda de ZinjaI
 HELPW_COMPLEMENTS_SECTION
 Ayudas de Complementos
 HELPW_FORUM_TEXT
-øLo que buscas no est· en la ayuda, est· desactualizado, errÛneo o incompleto? 
+¬øLo que buscas no est√° en la ayuda, est√° desactualizado, err√≥neo o incompleto? 
 HELPW_FORUM_BUTTON
 accede al Foro...
 HELPW_SEARCH_ERROR_EMPTY
@@ -1827,7 +1827,7 @@ Debe introducir al menos una palabra clave para buscar
 HELPW_SEARCH_SEARCHING
 Buscando...
 HELPW_SEARCH_RESULTS_TITLE
-Coincidencias en el tÌtulo:
+Coincidencias en el t√≠tulo:
 HELPW_SEARCH_RESULTS_BODY
 Coincidencias dentro del contenido:
 HELPW_SEARCH_NO_RESULTS_FOR
@@ -1839,7 +1839,7 @@ Iconos lanzadores
 XDG_NO_XDG
 Debe instalar xdg-utils para tener acceso todas las funcionalidades
 XDG_FIRST_TIME
-øDesea crear un icono para acceder a ZinjaI desde el menu del sistema o el escritorio?
+¬øDesea crear un icono para acceder a ZinjaI desde el menu del sistema o el escritorio?
 XDG_CREATE_DESKTOP
 Crear un icono en el escritorio
 XDG_CREATE_MENU
@@ -1851,7 +1851,7 @@ Mostrar en &ventana separada...
 INSPECTGRID_POPUP_EXPLORE
 &Explorar datos...
 INSPECTGRID_POPUP_SHOW_IN_RTEDITOR
-Editar durante la ejecuciÛn...
+Editar durante la ejecuci√≥n...
 INSPECTGRID_POPUP_SHOW_IN_HISTORY
 Generar historial de valores...
 WATCHPOINT_READ
@@ -1863,7 +1863,7 @@ Lectura/Escritura
 INSPECTGRID_POPUP_SET_READ
 Agregar como watchpoint
 LOCALGRID_POPUP_ADD_TO_INSPECTIONS_GRID
-Agregar como inspecciÛn en \"<{1}>\"
+Agregar como inspecci√≥n en \"<{1}>\"
 INSPECTGRID_POPUP_COPY_EXPRESSION
 Copiar &Expresion
 INSPECTGRID_POPUP_COPY_TYPE
@@ -1877,7 +1877,7 @@ Error al insertar watchpoint.
 INSPECTGRID_LEVEL
 Nivel
 INSPECTGRID_EXPRESSION
-ExpresiÛn
+Expresi√≥n
 INSPECTGRID_TYPE
 Tipo
 INSPECTGRID_VALUE
@@ -1927,9 +1927,9 @@ hexadecimal
 INSPECTGRID_FORMAT
 Formato
 INSPECTGRID_IMPRV_SHOW_IMPROVE
-Mostrar expresiÛn mejorada
+Mostrar expresi√≥n mejorada
 INSPECTGRID_IMPRV_DONT_IMPROVE
-No mejorar expresiÛn autom·ticamente
+No mejorar expresi√≥n autom√°ticamente
 INSPECTGRID_IMPRV_ADD_FOR_THIS_TYPE_GENERAL
 Agregar mejora para este tipo (generales)...
 INSPECTGRID_IMPRV_ADD_FOR_THIS_TYPE_PROJECT
@@ -1939,7 +1939,7 @@ Configurar (generales)...
 INSPECTGRID_IMPRV_CONF_PROYECT
 Configurar (proyecto)...
 INSPECTGRID_IMPRV_SUBMENU
-Mejoras autom·ticas seg˙n tipo
+Mejoras autom√°ticas seg√∫n tipo
 INSPECTGRID_POPUP_CLEAN_TABLE
 &Limpiar Tabla de Inspecciones
 INSPECTION_HISTORY_LOG_NONE
@@ -2013,7 +2013,7 @@ Lista de fuentes compartidos:
 LISTSHARED_REMOVE
 &Quitar de la lista
 LISTSHARED_SELECT_SOMETHING
-Debe seleccionar uno o m·s fuentes compartidos de la lista.
+Debe seleccionar uno o m√°s fuentes compartidos de la lista.
 LOCALS_NAME
 Nombre
 LOCALS_TYPE
@@ -2035,7 +2035,7 @@ Mostrar rutas relativas completas
 PREFERENCES_WRITING_BEAUTIFY_COMPILER_ERRORS
 Simplificar mensajes de error del compilador
 MAINW_REQUIRES_RECOMPILATION
-Los cambios tendr·n efecto a partir de la prÛxima compilaciÛn
+Los cambios tendr√°n efecto a partir de la pr√≥xima compilaci√≥n
 MAINW_OPENING
 Abriendo
 MAINW_PROBLEM_RENAMING
@@ -2049,9 +2049,9 @@ Guardar cambios siempre al cerrar un proyecto
 MAINW_SAVE_CHANGES_BEFORE_EXIT_QUESTION
 Hay cambios sin guardar. Desea guardarlos antes de salir?
 PROJMNGR_FUTURE_SOURCE_POST
- tenia fecha de modificaciÛn en el futuro. Se reemplazo por la fecha actual.
+ tenia fecha de modificaci√≥n en el futuro. Se reemplazo por la fecha actual.
 MAINW_SAVE_LINK_ERROR_TRUNCATED_FILE
-Este error puede deberse a compilaciones interrumpidas, o a la presencia\nde objetos compilados en otros sistemas. Si este fuera el caso, podrÌa\nsolucionarse simplemente recompilando el fuente asociado. øDesea recompilar\n\"<{1}>\" ahora?
+Este error puede deberse a compilaciones interrumpidas, o a la presencia\nde objetos compilados en otros sistemas. Si este fuera el caso, podr√≠a\nsolucionarse simplemente recompilando el fuente asociado. ¬øDesea recompilar\n\"<{1}>\" ahora?
 QUICKHELP_WORDS_TO_SEARCH
 Palabra a buscar:
 CAPTION_QUICKHELP
@@ -2061,7 +2061,7 @@ Abrir \"<{1}>\"
 MAINW_SAVE_CHANGES_BEFORE_CLOSING_QUESTION
 Hay cambios sin guardar. Desea guardarlos antes de cerrar el archivo?
 MAINW_ASK_CLOSE_SHARED
-El archivo esta siendo compartido con modificaciones.\nSi lo cierra dejara de estar disponible.\nøRealmente desea cerrar el archivo?
+El archivo esta siendo compartido con modificaciones.\nSi lo cierra dejara de estar disponible.\n¬øRealmente desea cerrar el archivo?
 MAINW_SHARE_AFTER_CLOSE
 Continuar compartiendo (\"sin modificaciones\") despues de cerrarlo.
 MAINW_QUICKHELP_INIT
@@ -2075,11 +2075,11 @@ Otros
 MAINW_CT_ALL
 Toda la salida
 MAINW_STATUS_RUN_FINISHED
-EjecuciÛn Finalizada
+Ejecuci√≥n Finalizada
 MAINW_COULDNOT_LAUNCH_PROCESS
 No se pudo lanzar el proceso
 MAINW_COULDNOT_RUN
-No se pudo lanzar la ejecuciÛn!
+No se pudo lanzar la ejecuci√≥n!
 MAINW_SAVE_PROJECT_BEFORE_CLOSING_QUESTION
 Desea guardar los cambios del proyecto anterior antes de cerrarlo?
 MAINW_CHANGE_CLOSE_ALL_QUESTION
@@ -2099,11 +2099,11 @@ Desea guardar los cambios del proyecto anterior antes de cerrarlo?
 MAINW_SAVE_CHANGES_QUESTION
 Hay cambios sin guardar. Desea guardarlos?
 MAINW_ADD_TO_PROJECT_QUESTION
-øDesea agregar el archivo al proyecto?
+¬øDesea agregar el archivo al proyecto?
 MAINW_ADD_TO_PROJECT_CHECK
 Hacer lo mismo para todos
 MAINW_MOVE_TO_PROJECT_PATH_QUESTION
-El archivo que intenta agregar no se encuentra en el directorio del\nproyecto. øDesea copiar el archivo al directorio del proyecto?
+El archivo que intenta agregar no se encuentra en el directorio del\nproyecto. ¬øDesea copiar el archivo al directorio del proyecto?
 MAINW_OVERWRITE_ON_PROJECT_PATH_QUESTION
 El archivo ya existe en el directorio de proyecto.\n
 MAINW_ERROR_PRITING
@@ -2111,7 +2111,7 @@ Ha ocurrido un error al intentar imprimir
 MAINW_CANT_OPEN_TEMPLATE_WHILE_PROJECT
 No puede abrir un ejemplo mientras trabaja en un proyecto.\nCierre el proyecto e intente nuevamente.
 MAINW_CANT_PROBLEM_WITH_ACCENTS_ON_LOAD
-El nombre del archivo o de alg˙n directorio en su ruta\ncontiene acentos u otro caracteres especiales. En este\nsistema ZinjaI no puede guardar correctamente los\ncambios del archivo a menos que modifique su nombre o ruta.
+El nombre del archivo o de alg√∫n directorio en su ruta\ncontiene acentos u otro caracteres especiales. En este\nsistema ZinjaI no puede guardar correctamente los\ncambios del archivo a menos que modifique su nombre o ruta.
 MAINW_NO_EXTENSION_ADD_CPP_QUESTION
 No ha definido una extension en el nombre de archivo indicado.\nSi es un codigo fuente se recomienda utilizar la extension cpp\npara que el compilador pueda identificar el lenguaje.\nDesea agregar la extension cpp al nombre?
 MAINW_ALWAYS_APPEND_EXTENSION
@@ -2123,21 +2123,21 @@ MAINW_INSERT_HEADIR_CPP
 MAINW_NO_HEADER_FOR
 No se encontro cabecera correspondiente a \"<{1}>\".
 DEBUG_STATUS_ATTACHED_TO
-Depurador adjuntado al proceso <{[1]}>. EjecuciÛn pausada.
+Depurador adjuntado al proceso <{[1]}>. Ejecuci√≥n pausada.
 DEBUG_STATUS_TARGET_DONE
-DepuraciÛn iniciada correctamente.
+Depuraci√≥n iniciada correctamente.
 DEBUG_RETURN_VALUE
 Valor de retorno:
 DEBUG_RETURN_FROM_FUNCTION
-Salir de la funciÛn
+Salir de la funci√≥n
 DEBUG_RUN_UNTIL_ERROR
-La direcciÛn actual no es v·lida.
+La direcci√≥n actual no es v√°lida.
 MAINW_EXPLORER_POPUP_CHANGE_PATH
-&Cambiar UbicaciÛn...
+&Cambiar Ubicaci√≥n...
 MAINW_EXPLORER_POPUP_LEVEL_UP
 &Subir un Nivel
 MAINW_EXPLORER_POPUP_TAKE_FROM_SOURCE
-Tomar UbicaciÛn del Archivo Abierto
+Tomar Ubicaci√≥n del Archivo Abierto
 MAINW_EXPLORER_POPUP_OPEN_ALL
 &Abrir Todos los Archivos
 MAINW_EXPLORER_POPUP_OPEN_SOURCES
@@ -2157,15 +2157,15 @@ MAINW_EXPLORER_POPUP_SHOW_ALL
 MAINW_EXPLORER_POPUP_SHOW_SOURCES
 &Mostrar Solo los Fuentes
 MAINW_EXPLORER_SELECT_PATH
-Seleccione la ubicaciÛn:
+Seleccione la ubicaci√≥n:
 MAINW_GENERATE_AUTOCOMP_INDEX_EMPTY
-No hay fuentes para generar el Ìndice. Abra uno \no m·s archivos para que ZinjaI analice y extraiga \nlos sÌmbolos que conformar·n el nuevo Ìndice
+No hay fuentes para generar el √≠ndice. Abra uno \no m√°s archivos para que ZinjaI analice y extraiga \nlos s√≠mbolos que conformar√°n el nuevo √≠ndice
 MAINW_GENERATE_AUTOCOMP_INDEX_CAPTION
-GeneraciÛn de Ìndice de autocompletado
+Generaci√≥n de √≠ndice de autocompletado
 MAINW_GENERATE_AUTOCOMP_INDEX_NAME
-Nombre del nuevo Ìndice
+Nombre del nuevo √≠ndice
 MAINW_GENERATE_AUTOCOMP_INDEX_OVERWRITE
-El indice ya existe, ødesea reemplazarlo?
+El indice ya existe, ¬ødesea reemplazarlo?
 MAINW_GENERATE_AUTOCOMP_INDEX_BASEDIR
 Directorio base (para formar las rutas relativas para los #includes):
 MAINW_GENERATE_AUTOCOMP_INDEX_GENERATED
@@ -2183,13 +2183,13 @@ Generando macro, presione Ctrl+Shift+Q para finalizar.
 MAINW_MACRO_STOP
 Macro guardada, presione Ctrl+Q para reproducirla.
 MAINW_RUN_HEADER_WARNING
-Esta intentando compilar/ejecutar un archivo de cabecera.\nProbablemente deba intentar ejecutar un archivo fuente que\nincluya esta cabecera. øDesea continuar?\n\nNota: puede configurar un fuente para que se ejecute siempre\ndicho fuente sin importar cual otro tenga el foco con click\nderecho sobre la pesataÒa del mismo.
+Esta intentando compilar/ejecutar un archivo de cabecera.\nProbablemente deba intentar ejecutar un archivo fuente que\nincluya esta cabecera. ¬øDesea continuar?\n\nNota: puede configurar un fuente para que se ejecute siempre\ndicho fuente sin importar cual otro tenga el foco con click\nderecho sobre la pesata√±a del mismo.
 MAINW_RUN_HEADER_CHECK
 No volver a mostrar este mensaje
 MAINW_UNDO_HISTORY
 Historial de cambios
 COMP_ARG_GENERIC_INFO
-Para poder generar la informaciÛn de profiling que\nanaliza <{1}>, se deben utilizar argumentos especÌficos\nal compilar, luego recompilar todo el proyecto/programa\npara que estos cambios tengan efecto (si no lo hace ahora,\ndeber· luego utilizar el comando \"Limpiar\" del men˙ \n\"EjecuciÛn\") y finalmente ejecutar el programa.
+Para poder generar la informaci√≥n de profiling que\nanaliza <{1}>, se deben utilizar argumentos espec√≠ficos\nal compilar, luego recompilar todo el proyecto/programa\npara que estos cambios tengan efecto (si no lo hace ahora,\ndeber√° luego utilizar el comando \"Limpiar\" del men√∫ \n\"Ejecuci√≥n\") y finalmente ejecutar el programa.
 MAINW_EXTERN_TOOL_ERROR
 Ha ocurrido un error al ejecutar <{1}>.
 MAINW_GPROF_OUTPUT_MISSING
@@ -2205,7 +2205,7 @@ Eliminar nodos bajo este umbral (%):
 MAINW_GPROF_DRAWING
 Dibujando grafo...
 MAINW_GPROF_ERROR
-Ha ocurrido un error al intentar procesar la informaciÛn de perfilado
+Ha ocurrido un error al intentar procesar la informaci√≥n de perfilado
 MAINW_GPROF_SHOWING
 Mostrando resultados...
 MAINW_GPROF_GRAPH_TITLE
@@ -2279,9 +2279,9 @@ Seleccione los archivos a agregar
 MAINW_PT_AUTO
 <determinar por extension>
 MULTIFILE_WHERE
-Agregar en categorÌa
+Agregar en categor√≠a
 MULTIFILE_CONFIRM_ADD
-øDesea agregar <{1}> archivos al proyecto?
+¬øDesea agregar <{1}> archivos al proyecto?
 GENERAL_CONFIRM
 Confirmacion
 OSD_ADDING_FILES
@@ -2357,7 +2357,7 @@ Permite seleccionar que tipo de funciones y contenedores quiere utilizar .
 NEWWIZARD_TIP_PROJECT
 Crea un nuevo proyecto. A diferencia de un programa simple, el proyecto puede constar de mas de un archivo fuente y guarda tambien otras configuraciones como bibliotecas utilizadas, parametros para el compilador, etc.
 NEWWIZARD_TIP_IMPORT
-Crea un archivo de proyecto para ZinjaI a partir de fuentes ya existentes. Utilice esta opciÛn para migrar a ZinjaI proyectos creados con otros IDEs o basados en Makefiles o herramientas similares.
+Crea un archivo de proyecto para ZinjaI a partir de fuentes ya existentes. Utilice esta opci√≥n para migrar a ZinjaI proyectos creados con otros IDEs o basados en Makefiles o herramientas similares.
 NEWWIZARD_SOURCE
 Archivo Fuente 
 NEWWIZARD_HEADER
@@ -2453,13 +2453,13 @@ no encontrado
 RECENT_NO_RESULTS
 <<no se encontraron coincidencias>>
 RECENT_CONFIRM_CLEAR_PROJECT_HISTORY
-øDesea eliminar la lista de proyectos recientes?
+¬øDesea eliminar la lista de proyectos recientes?
 RECENT_CONFIRM_CLEAR_FILE_HISTORY
-øDesea eliminar la lista de archivos recientes?
+¬øDesea eliminar la lista de archivos recientes?
 OPENSHARED_CAPTION
 Abrir Compartido
 OPENSHARED_STEP_1
-1) DirecciÛn de origen:
+1) Direcci√≥n de origen:
 OPENSHARED_STEP_2
 2) Seleccion un archivo:
 OPENSHARED_GET_SOURCE_BUTTON
@@ -2503,7 +2503,7 @@ Tema de Iconos
 PREFERENCES_TOOLBARS
 Barras de Herram.
 PREFERENCES_DEBUGGING
-DepuraciÛn
+Depuraci√≥n
 PREFERENCES_PATHS
 Rutas
 PREFERENCES_GENERAL_GUI_LANGUAGE
@@ -2513,7 +2513,7 @@ Mostrar sugerencias al inicio
 PREFERENCES_GENERAL_SHOW_WELCOME_PANEL
 Mostrar panel de bienvenida
 PREFERENCES_GENERAL_SHOW_HELP_TABS
-Mostrar pestaÒas de ayuda en cuadro de di·logo (*)
+Mostrar pesta√±as de ayuda en cuadro de di√°logo (*)
 PREFERENCES_GENERAL_HISTORY_LEN
 Archivos en el historial
 PREFERENCES_GENERAL_SHOW_FILES_EXPLORER_ON_STARTUP
@@ -2527,39 +2527,39 @@ Utilizar una sola instancia de ZinjaI al abrir archivos desde la linea de comand
 PREFERENCES_GENERAL_CHECK_FOR_UPDATES
 Verificar si existen nuevas versiones al iniciar
 PREFERENCES_GENERAL_DISABLE_UBUNTU_TWEAKS
-Deshabilitar la interfaz de men˙es y scrollbars especial de Unity (*)
+Deshabilitar la interfaz de men√∫es y scrollbars especial de Unity (*)
 PREFERENCES_GENERAL_FIX_MAC_DEADKEYS
-Tratamiento especial de las telcla '[' y '{' (para teclados en espaÒol ISO)
+Tratamiento especial de las telcla '[' y '{' (para teclados en espa√±ol ISO)
 PREFERENCES_CUSTOMIZE_SHORTCUTS
 Personalizar atajos de teclado...
 PREFERENCES_GENERAL_ASTERIX_WILL_APPLY_NEXT_TIME
-(*) tendr· efecto la proxima vez que inicie ZinjaI
+(*) tendr√° efecto la proxima vez que inicie ZinjaI
 PREFERENCES_DEBUG_1
 Interfaz
 PREFERENCES_DEBUG_2
 Avanzado
 PREFERENCES_DEBUG_ALLOW_EDITION
-Permitir editar los fuentes durante la depuraciÛn
+Permitir editar los fuentes durante la depuraci√≥n
 PREFERENCES_DEBUG_REORGANIZE_PANELS
-Reacomodar los paneles al iniciar/finalizar la depuraciÛn
+Reacomodar los paneles al iniciar/finalizar la depuraci√≥n
 PREFERENCES_DEBUG_INSPECTIONS_PANEL_ON_RIGHT
 Colocar el panel de inspecciones a la derecha
 PREFERENCES_DEBUG_SHOW_THREAD_LIST
-Mostrar lista de hilos de ejecuciÛn
+Mostrar lista de hilos de ejecuci√≥n
 PREFERENCES_DEBUG_SHOW_DEBUGGER_LOG
 Mostrar el panel de mensajes del depurador
 PREFERENCES_DEBUG_ORGANIZE_TOOLBARS
-Reacomodar las barras de herramienta al iniciar/finalizar la depuraciÛn
+Reacomodar las barras de herramienta al iniciar/finalizar la depuraci√≥n
 PREFERENCES_DEBUG_ACTIVATE_WINDOW_ON_INTERRUPTION
-Mostrar ZinjaI cuando se interrumpe la ejecuciÛn
+Mostrar ZinjaI cuando se interrumpe la ejecuci√≥n
 PREFERENCES_DEBUG_USE_COLOURS_FOR_INSPECTIONS
 Utilizar colores en las tablas de inspecciones y trazado inverso
 PREFERENCES_DEBUG_ENABLE_CORE_DUMP
 Habilitar volcado de memoria al ejecutar sin depurador
 PREFERENCES_DEBUG_CATCH_THROW
-Detenerse al lanzar una excepciÛn (throw)
+Detenerse al lanzar una excepci√≥n (throw)
 PREFERENCES_DEBUG_LOAD_ALL_DEBUG_INFO
-Cargar toda la informaciÛn de depuracion antes de comenzar
+Cargar toda la informaci√≥n de depuracion antes de comenzar
 PREFERENCES_DEBUG_RECOMPILE_AUTOMATICALLY
 Recompilar automaticamente antes de depurar si es necesario
 PREFERENCES_DEBUG_ALWAYS_RUN_IN_DEBUGGER
@@ -2567,7 +2567,7 @@ Siempre ejecutar en el depurador
 PREFERENCES_DEBUG_INSPECTIONS_CAN_HAVE_SIDE_EFFECTS
 Considerar side-effects al evaluar inspecciones
 PREFERENCES_DEBUG_IMPROVE_INSPECTIONS_BY_TYPE
-Mejorar inspecciones autom·ticamente segun tipo
+Mejorar inspecciones autom√°ticamente segun tipo
 PREFERENCES_DEBUG_IMPROVE_INSPECTIONS_SETTINGS
 Configurar...
 PREFERENCES_DEBUG_GDB_MACROS_FILE
@@ -2577,9 +2577,9 @@ Utilizar lista negra en el paso a paso
 PREFERENCES_DEBUG_BLACKLIST_BUTTON
 Configurar...
 PREFERENCES_DEBUG_NO_DEBUG_HEAP
-Deshabilitar heap especial de widondows para deburaciÛn
+Deshabilitar heap especial de widondows para deburaci√≥n
 PREFERENCES_DEBUG_VALIDATE_BREAKPOINT_ADDRESS
-Validar direcciÛn antes de colocar un punto de interrupciÛn
+Validar direcci√≥n antes de colocar un punto de interrupci√≥n
 PREFERENCES_TOOLBARS_WICH
 Barra de herramientas a utilizar:
 PREFERENCES_TOOLBARS_DOCK_TOP
@@ -2593,9 +2593,9 @@ Flotante
 PREFERENCES_TOOLBARS_MODIFY
 Modificar...
 PREFERENCES_TOOLBARS_RESET
-Reestablecer configuraciÛn por defecto
+Reestablecer configuraci√≥n por defecto
 PREFERENCES_TOOLBAR_ICON_SIZE
-TamaÒo de icono
+Tama√±o de icono
 PREFERENCES_SIMPLE
 Programa simple
 PREFERENCES_PROJECT
@@ -2603,13 +2603,13 @@ Proyecto
 PREFERENCES_GENERAL_MAX_JOBS
 Cantidad de pasos en paralelo al compilar
 PREFERENCES_STOP_COMPILING_ON_ERROR
-Detener la compilaciÛn de un proyecto al encontrar el primer error
+Detener la compilaci√≥n de un proyecto al encontrar el primer error
 PREFERENCES_GENERAL_SAVE_PROJECT_ON_CLOSE
 Guardar siempre el proyeto al salir
 PREFERENCES_GENERAL_SHOW_FILES_EXPLORER_ON_PROJECT
 Mostrar el explorador de archivos al abrir un proyecto
 PREFERENCES_USE_CACHE_FOR_SUBCMD
-Usar cache para la ejecuciÛn de subcomandos
+Usar cache para la ejecuci√≥n de subcomandos
 PREFERENCES_USE_CLEAR_SUBCMD_CACHE
 Limpiar
 PREFERENCES_FILE_EXTENSION_SOURCE
@@ -2627,25 +2627,25 @@ Mostrar Asistente
 PREFERENCES_SIMPLE_DEFAULT_CPP_TEMPLATE
 Plantilla por defecto para abrir fuentes C++
 PREFERENCES_SIMPLE_EXTRA_CPP_COMPILER_ARGUMENTS
-Par·metros adicionales para el compilador C++
+Par√°metros adicionales para el compilador C++
 PREFERENCES_SIMPLE_DEFAULT_C_TEMPLATE
 Plantilla por defecto para abrir fuentes C
 PREFERENCES_SIMPLE_EXTRA_C_COMPILER_ARGUMENTS
-Par·metros adicionales para el compilador C
+Par√°metros adicionales para el compilador C
 PREFERENCES_SIMPLE_WAIT_KEY_AFTER_RUNNING
-Esperar una tecla luego de la ejecuciÛn
+Esperar una tecla luego de la ejecuci√≥n
 PREFERENCES_SIMPLE_ALWAYS_ASK_ARGS
 Siempre pedir argumentos al ejecutar
 PREFERENCES_SIMPLE_ADD_CPP_EXTENSION
-Agregar la extensiÛn cpp si se omite al guardar
+Agregar la extensi√≥n cpp si se omite al guardar
 PREFERENCES_TOOLCHAIN
-Herramientas de compilaciÛn
+Herramientas de compilaci√≥n
 PREFERENCES_STYLE_SINTAX_HIGHLIGHT
 Colorear sintaxis
 PREFERENCES_STYLE_DEFINE_COLOURS
 Definir colores...
 PREFERENCES_STYLE_LINE_WRAP
-Ajuste de linea din·mico
+Ajuste de linea din√°mico
 PREFERENCES_STYLE_WRAP_NONE
 Nunca
 PREFERENCES_STYLE_WRAP_ALL_BUT_SOURCES
@@ -2659,17 +2659,17 @@ Mostrar espacios y caracteres de fin de linea
 PREFERENCES_STYLE_SHOW_LINE_NUMBERS
 Mostrar numeros de linea
 PREFERENCES_STYLE_ENABLE_CODE_FOLDING
-Habilitar plegado de cÛdigo
+Habilitar plegado de c√≥digo
 PREFERENCES_STYLE_TAB_WIDTH
 Ancho del tabulado
 PREFERENCES_STYLE_SPACES_INTEAD_TABS
 Colocar espacios en lugar de tabs
 PREFERENCES_STYLE_EDGE_COLUM
-Mostrar linea guÌa en la columna
+Mostrar linea gu√≠a en la columna
 PREFERENCES_STYLE_FONT_NAME
-Fuente para el cÛdigo
+Fuente para el c√≥digo
 PREFERENCES_STYLE_SCREEN_FONT_SIZE
-TamaÒo de la fuente en pantalla
+Tama√±o de la fuente en pantalla
 PREFERENCES_STYLE_PRINTING_FONT_SIZE
 para impresion
 PREFERENCES_STYLE_HIDE_MENUS_ON_FULLSCREEN
@@ -2683,11 +2683,11 @@ Generales
 PREFERENCES_ASSIST_2
 Autocompletado
 PREFERENCES_WRITING_INTELLIGENT_EDITING
-EdiciÛn inteligente
+Edici√≥n inteligente
 PREFERENCES_WRITING_AUTOCLOSE_BRACKETS
-Cerrar llaves autom·ticamente al presionar Enter
+Cerrar llaves autom√°ticamente al presionar Enter
 PREFERENCES_WRITING_AUTOCLOSE_STUFF
-Siempre cerrar llaves, parÈntesis y comillas autom·ticamente
+Siempre cerrar llaves, par√©ntesis y comillas autom√°ticamente
 PREFERENCES_WRITING_INDENT_ON_PASTE
 Corregir indentado al pegar
 PREFERENCES_WRITING_CHECK_FOR_EMPTY_LAST_LINE
@@ -2695,9 +2695,9 @@ Controlar que quede una linea en blanco al final de cada archivo
 PREFERENCES_WRITING_SHOW_TOOLTIPS_FOR_VAR_TYPES
 Utilizar tooltips para identificar tipos de variables
 PREFERENCES_WRITTING_AUTOCODES_FILE
-Archivo de definiciones de plantillas de auto-cÛdigo
+Archivo de definiciones de plantillas de auto-c√≥digo
 PREFERENCES_GENERAL_SPANISH_COMPILER_OUTPUT
-Mostrar errores de compilaciÛn en EspaÒol (Ver Ayuda!) (*)
+Mostrar errores de compilaci√≥n en Espa√±ol (Ver Ayuda!) (*)
 PREFERENCES_WRITING_AUTOCOMPLETION
 Autocompletado
 PREFERENCES_WRITTING_AUTOCOMP_NONE
@@ -2711,11 +2711,11 @@ Habilitado, por similaridad
 PREFERENCES_WRITING_AUTOCOM_FILTERS
 Filtrar resultados de autocompletado al continuar escribiendo
 PREFERENCES_WRITING_ENABLE_AUTOCOMP_CALLTIPS
-Mostrar info. adicional junto al men˙ de autocompletado
+Mostrar info. adicional junto al men√∫ de autocompletado
 PREFERENCES_WRITING_ENABLE_CALLTIPS
-Mostrar ayuda de llamadas a funciones y mÈtodos
+Mostrar ayuda de llamadas a funciones y m√©todos
 PREFERENCES_WRITING_AUTOCOMPLETION_INDEXES
-Õndices de autocompletado a utilizar
+√çndices de autocompletado a utilizar
 PREFERENCES_SKIN_AVAILABLE_THEMES
 Temas disponibles
 PREFERENCES_SKIN_DEFAULT_THEME
@@ -2739,9 +2739,9 @@ Comando del depurador
 PREFERENCES_COMMANDS_CONSOLE
 Comando de la terminal
 PREFERENCES_CREATE_ICONS
-Crear/Actualizar accesos directos en el escritorio/men˙ del sistema...
+Crear/Actualizar accesos directos en el escritorio/men√∫ del sistema...
 PREFERENCES_NOTE_GCC_PATHS
-Nota: La configuraciÛn de las rutas relacionadas al compilador\nse realiza desde la pestaÒa \"Programa/Proyecto\" utilizando\nel botÛn \"...\" de la opciÛn \"Herramientas de compilaciÛn\".
+Nota: La configuraci√≥n de las rutas relacionadas al compilador\nse realiza desde la pesta√±a \"Programa/Proyecto\" utilizando\nel bot√≥n \"...\" de la opci√≥n \"Herramientas de compilaci√≥n\".
 PREFERENCES_COMMANDS_EXPLORER
 Comando del explorador de archivos
 PREFERENCES_COMMANDS_IMAGE_VIEWER
@@ -2751,15 +2751,15 @@ Comando del navegador Web
 PREFERENCES_COMMANDS_XDOT_COMMAND
 Comando del visor de grafos (xdot)
 PREFERENCES_COMMANDS_DOXYGEN
-UbicaciÛn del ejecutable de Doxygen
+Ubicaci√≥n del ejecutable de Doxygen
 PREFERENCES_COMMANDS_WXFORMBUILDER
-UbicaciÛn del ejecutable de wxFormBuilder
+Ubicaci√≥n del ejecutable de wxFormBuilder
 PREFERENCES_COMMANDS_VALGRIND
-UbicaciÛn del ejecutable de Valgrind
+Ubicaci√≥n del ejecutable de Valgrind
 PREFERENCES_COMMANDS_CPPCHECK
-UbicaciÛn del ejecutable de CppCheck
+Ubicaci√≥n del ejecutable de CppCheck
 PREFERENCES_CANNOT_DEFAULT_EXTERN_TOOLCHAIN
-La herramienta de compilaciÛn por defecto (pestaÒa\nPrograma/Proyecto) no puede ser de tipo externa
+La herramienta de compilaci√≥n por defecto (pesta√±a\nPrograma/Proyecto) no puede ser de tipo externa
 PREFERENCES_THEME_WILL_APPLY_ON_RESTART
 El tema seleccionado se aplicara completamente\nla proxima vez que reinicie ZinjaI
 PREFERENCES_DEBUG_SETUP_BLACKLIST
@@ -2769,17 +2769,17 @@ PREFERENCES_OPEN_FILE
 PREFERENCES_EDIT_FILE
 &Editar archivo...
 PREFERENCES_FILE_NOT_FOUND_OFFER_CREATE
-El archivo \"<{1}>\" no existe.\nøDesea crearlo?
+El archivo \"<{1}>\" no existe.\n¬øDesea crearlo?
 PREFERENCES_ERROR_CREATING_FILE
 Error creando el archivo \"<{1}>\".
 PREFERENCES_EDIT_TOOLBAR
 Barra de Herramientas <{1}>
 PREFERENCES_TOOLBARS_RESET_WARNING
-Perdera todas las modificiaciones realizadas a las\nbarras de herramientas. øDesea continuar?
+Perdera todas las modificiaciones realizadas a las\nbarras de herramientas. ¬øDesea continuar?
 LANG_MAX_JOBS_TIP
-Este campo define la cantidad de objetos que se compilan en simultaneo al construir un proyecto. Si su pc tiene mas de un nucleo, la cantidad de nucleos, o la mitad son valores recomendables. Consulte la ayuda para m·s detalles. ZinjaI detecta en el sistema actual <{1}> nucleos.
+Este campo define la cantidad de objetos que se compilan en simultaneo al construir un proyecto. Si su pc tiene mas de un nucleo, la cantidad de nucleos, o la mitad son valores recomendables. Consulte la ayuda para m√°s detalles. ZinjaI detecta en el sistema actual <{1}> nucleos.
 PROJECTCONFIG_CAPTION
-Opciones de CompilaciÛn y EjecuciÛn
+Opciones de Compilaci√≥n y Ejecuci√≥n
 PROJECTCONFIG_USE_PROFILE
 Utilizar
 PROJECTCONFIG_NEW_PROFILE
@@ -2793,7 +2793,7 @@ Ayuda
 PROJECTCONFIG_GENERAL
 General
 PROJECTCONFIG_COMPILING
-CompilaciÛn
+Compilaci√≥n
 PROJECTCONFIG_LINKING
 Enlazado
 PROJECTCONFIG_LIBRARIES
@@ -2801,13 +2801,13 @@ Bibliotecas
 PROJECTCONFIG_SEQUENCE
 Secuencia
 PROJECTCONFIG_LINKING_EXTRA_ARGS
-Par·metros extra para el enlazado
+Par√°metros extra para el enlazado
 PROJECTCONFIG_LINKING_EXTRA_PATHS
 Directorios adicionales para buscar bibliotecas
 PROJECTCONFIG_LINKING_EXTRA_LIBS
 Bibliotecas a enlazar
 PROJECTCONFIG_DEBUG_INFO
-InformaciÛn para depuraciÛn
+Informaci√≥n para depuraci√≥n
 PROJECTCONFIG_DEBUG_INFO_KEEP
 Mantener en el binario
 PROJECTCONFIG_DEBUG_INFO_COPY
@@ -2819,7 +2819,7 @@ Habilitar optimizaciones durante el enlazado (LTO)
 PROJECTCONFIG_LINKING_IS_CONSOLE_PROGRAM
 Es un programa de consola
 PROJECTCONFIG_LINKING_FORCE_RELINK
-Reenlazar obligatoriamente en la proxima compilaciÛn/ejecuciÛn
+Reenlazar obligatoriamente en la proxima compilaci√≥n/ejecuci√≥n
 PROJECTCONFIG_GENERAL_ICON_PATH
 Icono del ejecutable (solo Windows)
 PROJECTCONFIG_GENERAL_MANIFEST_PATH
@@ -2827,25 +2827,25 @@ Archivo manifest.xml (solo Windows)
 PROJECTCONFIG_GENERAL_EXE_PATH
 Ubicacion del ejecutable
 PROJECTCONFIG_GENERAL_EXEC_METHOD
-Mecanismo de ejecuciÛn
+Mecanismo de ejecuci√≥n
 PROJECTCONFIG_GENERAL_EXEC_METHOD_REGULAR
 Regular (se lanza directamente el ejecutable)
 PROJECTCONFIG_GENERAL_EXEC_METHOD_WRAPPER
 Mediante un wrapper (otro programa lanza al ejecutable)
 PROJECTCONFIG_GENERAL_EXEC_METHOD_INI
-Con inicializaciÛn (se ejecuta un script antes)
+Con inicializaci√≥n (se ejecuta un script antes)
 PROJECTCONFIG_GENERAL_EXEC_METHOD_SCRIPT
-Solo script (el script deber· lanzar el ejecutable)
+Solo script (el script deber√° lanzar el ejecutable)
 PROJECTCONFIG_GENERAL_SCRIPT
-Script para ejecuciÛn/comando wrapper
+Script para ejecuci√≥n/comando wrapper
 PROJECTCONFIG_GENERAL_WORKDIR
 Directorio de trabajo
 PROJECTCONFIG_GENERAL_RUNNING_ARGS
-Argumentos para la ejecuciÛn
+Argumentos para la ejecuci√≥n
 PROJECTCONFIG_GENERAL_ASK_ARGS
 Siempre pedir argumentos al ejecutar
 PROJECTCONFIG_GENERAL_WAIT_KEY
-Esperar una tecla luego de la ejecuciÛn
+Esperar una tecla luego de la ejecuci√≥n
 PROJECTCONFIG_GENERAL_WAIT_KEY_NEVER
 Nunca
 PROJECTCONFIG_GENERAL_WAIT_KEY_ERROR
@@ -2883,9 +2883,9 @@ Nivel 2
 PROJECTCONFIG_COMPILING_OPTIM_LEVEL_3
 Nivel 3
 PROJECTCONFIG_COMPILING_OPTIM_SIZE
-Reducir TamaÒo
+Reducir Tama√±o
 PROJECTCONFIG_COMPILING_OPTIM_DEBUG
-DepuraciÛn
+Depuraci√≥n
 PROJECTCONFIG_COMPILING_OPTIM_FAST
 Velocidad
 PROJECTCONFIG_GENERAL_TEMP_FOLDER
@@ -2901,9 +2901,9 @@ PROJECTCONFIG_PROFILE_NULL
 PROJECTCONFIG_COPY_PROFILE_FROM
 Copiar de:
 PROJECTCONFIG_CANT_DELETE_LAST_PROFILE
-No puede eliminar la ˙nica configuraciÛn existente
+No puede eliminar la √∫nica configuraci√≥n existente
 PROJECTCONFIG_CONFIRM_DELETE_PRE
-øSeguro que desea eliminar la configuraciÛn 
+¬øSeguro que desea eliminar la configuraci√≥n 
 PROJECTCONFIG_PROFILE_NEW_NAME
 Nuevo nombre:
 PROJECTCONFIG_ASK_FOR_SETTING_CURRENT_PROFILE
@@ -2913,7 +2913,7 @@ Configuracion activa
 PROJECTCONFIG_EXE_NAME_MISSING
 No se ha definido ubicacion (primer campo en \"General\") para el ejecutable.\n Este campo no puede quedar vacio.
 PROJECTCONFIG_STEPS_COMPILATION_SEQUENCE
-Secuencia de compilaciÛn:
+Secuencia de compilaci√≥n:
 PROJECTCONFIG_STEPS_ADD
 Agregar...
 PROJECTCONFIG_STEPS_EDIT
@@ -2959,7 +2959,7 @@ Configuracion de Proyecto
 PROJECTCONFIG_TAB_GENERAL
 General
 PROJECTCONFIG_TAB_MORE
-M·s
+M√°s
 PROJECTCONFIG_TAB_INFO
 Info
 PROJECTGENERAL_NAME
@@ -2981,19 +2981,19 @@ Heredar archivos de
 PROJECTGENERAL_AUTOCOMP_EXTRA
 Indices de autocompletado adicionales
 PROJECTGENERAL_CUSTOM_HELPPAGE
-P·gina de ayuda personalizada
+P√°gina de ayuda personalizada
 PROJECTGENERAL_COMPILE_AND_RUN
- CompilaciÛn y EjecuciÛn (generales)... 
+ Compilaci√≥n y Ejecuci√≥n (generales)... 
 PROJECTGENERAL_BYSRC_OPTIONS
- Opciones de CompilaciÛn (por fuente)... 
+ Opciones de Compilaci√≥n (por fuente)... 
 PROJECTGENERAL_AUTOIMPROVE_TEMPLATES
- Mejora de inspecciones seg˙n tipo... 
+ Mejora de inspecciones seg√∫n tipo... 
 PROJECTGENERAL_DOXYGEN
- ConfiguraciÛn Doxygen... 
+ Configuraci√≥n Doxygen... 
 PROJECTGENERAL_CPPCHECK
- ConfiguraciÛn CppCheck... 
+ Configuraci√≥n CppCheck... 
 PROJECTGENERAL_WXFB
- IntegraciÛn con wxFormBuilder... 
+ Integraci√≥n con wxFormBuilder... 
 PROJECTGENERAL_CUSTOM_TOOLS
  Herramientas Personalizadas... 
 PROJECTGENERAL_COMBINE_TEMPLATE
@@ -3001,11 +3001,11 @@ PROJECTGENERAL_COMBINE_TEMPLATE
 PROJECTGENERAL_ZPR_FILE
 Archivo de proyecto:
 PROJECTGENERAL_STATISTICS
- EstadÌsticas... 
+ Estad√≠sticas... 
 PROJECTGENERAL_GRAPH
  Grafo de archivos... 
 PROJECTGENERAL_LIZARD
- An·lisis de complejidad... 
+ An√°lisis de complejidad... 
 PROJECTGENERAL_AUTOCOMPLETION
 Autocompletado
 PROJECTGENERAL_INDEXES
@@ -3013,7 +3013,7 @@ Indices:
 PROJECTGENERAL_FILE_NOT_EXISTS
 El archivo no existe
 PROYSTATS_CAPTION
-EstadÌsticas del Proyecto
+Estad√≠sticas del Proyecto
 PROYSTATS_NUM_TOTAL
 Archivos en el Proyecto
 PROYSTATS_NUM_HEADERS
@@ -3023,7 +3023,7 @@ Fuentes
 PROYSTATS_NUM_OTHERS
 Otros
 PROYSTATS_DISK_USAGE
-TamaÒo en Disco (*)
+Tama√±o en Disco (*)
 PROYSTATS_LINES
 Lineas de Codigo
 PROYSTATS_NUM_CLASSES
@@ -3037,7 +3037,7 @@ Macros de Preprocesador
 PROYSTATS_NOTE_DISK_USAGE
 (*) no incluye binarios ni temporales
 REALTIMEINSP_ERROR_CREATING_INSPECTION
-Ha ocurrido un error al registrar la inspecciÛn
+Ha ocurrido un error al registrar la inspecci√≥n
 CPPREF_CAPTION
 Referencia C/C++
 HELPW_SEARCH_RESULTS
@@ -3045,7 +3045,7 @@ Resultados:
 CPPREF_SEARCH_NO_RESULTS_FOR
 No se encontraron coincidencias para \"
 CPPREF_NOT_FOUND
-No se encontrÛ el archivo indice. Es probable que la\nreferencia no est· instalada, ya que no se incluye por\ndefecto en todas las versiones de ZinjaI.\n\nSi dispone de acceso a internet puede descargarla e\ninstalarla como complemento ahora.
+No se encontr√≥ el archivo indice. Es probable que la\nreferencia no est√° instalada, ya que no se incluye por\ndefecto en todas las versiones de ZinjaI.\n\nSi dispone de acceso a internet puede descargarla e\ninstalarla como complemento ahora.
 CPPREF_INSTALL_NOW
 Descargar e instalar ahora
 SHARESOURCE_CAPTION
@@ -3119,23 +3119,23 @@ No se encontraron mas cambios
 SOURCE_EXTERNAL_MODIFICATION_ASK_RELOAD
 El archivo fue modificado por otro programa.\nDesea recargarlo para obtener las modificaciones?
 DEBUG_CANT_EDIT_WHILE_DEBUGGING
-Por defecto, no se puede modificar el fuente mientras se encuentra\ndepurando un programa, ya que de esta forma pierde la relaciÛn que\nexiste entre la informaciÛn que brinda el depurador a partir del\narchivo binario, y el fuente que est· visualizando.
+Por defecto, no se puede modificar el fuente mientras se encuentra\ndepurando un programa, ya que de esta forma pierde la relaci√≥n que\nexiste entre la informaci√≥n que brinda el depurador a partir del\narchivo binario, y el fuente que est√° visualizando.
 DEBUG_ALLOW_EDIT_WHILE_DEBUGGING
 Permitir editar igualemente
 MAINW_CHANGES_CONFIRM_RELOAD
 Hay Cambios sin guardar, desea recargar igualmente la version del disco?
 MAINW_PRESS_ESC_TO_FINISH_RECT_EDIT
-Presione ESC o mueva el cursor de texto a otra linea para volver al modo de ediciÛn normal.
+Presione ESC o mueva el cursor de texto a otra linea para volver al modo de edici√≥n normal.
 TEMPLATECOMB_CAPTION
 Combinar Plantillas
 TEMPLATECOMB_ACTION
-AcciÛn
+Acci√≥n
 TEMPLATECOMB_ERROR
 Error al abrir el archivo de proyecto
 TEMPLATECOMB_PROFILE_FIELDS
 Campos a combinar/reemplazar por perfil:
 TEMPLATECOMB_CUSTOM_STEPS
-Pasos de compilaciÛn personalizados
+Pasos de compilaci√≥n personalizados
 TEMPLATECOMB_GENERAL_FIELDS
 Opciones generales a combinar:
 TEMPLATECOMB_ACTION_NONE
@@ -3173,17 +3173,17 @@ Cerrar
 TOOLBAREDITOR_SELECT_ICONS
 Seleccione los iconos que desea en la barra:
 TOOLCHAINS_CAPTION
-Personalizar herramientas de compilaciÛn
+Personalizar herramientas de compilaci√≥n
 TOOLCHAINS_GENERAL_SETTINGS
 General
 TOOLCHAINS_FIXED_SETTINGS
-ConfiguraciÛn fija
+Configuraci√≥n fija
 TOOLCHAINS_USER_ARGUMENTS
 Argumentos configurables
 TOOLCHAINS_ERROR_EMPTY_NAME
 Debe completar el nombre.
 TOOLCHAINS_DESCRIPTION
-DescripciÛn
+Descripci√≥n
 TOOLCHAINS_NAME
 Nombre de archivo
 TOOLCHAINS_TYPE
@@ -3193,17 +3193,17 @@ Directorio base del compilador
 TOOLCHAINS_BIN_PATH
 Directorios con ejecutables
 TOOLCHAINS_BUILD_COMMAND
-Comando de construcciÛn
+Comando de construcci√≥n
 TOOLCHAINS_CLEAN_COMMAND
 Comando de limpieza
 TOOLCHAINS_C_COMMAND
 Comando del compilador C
 TOOLCHAINS_C_OPTIONS
-Argumentos para la compilaciÛn C
+Argumentos para la compilaci√≥n C
 TOOLCHAINS_CPP_COMMAND
 Comando del compilador C++
 TOOLCHAINS_CPP_OPTIONS
-Argumentos para la compilaciÛn C++
+Argumentos para la compilaci√≥n C++
 TOOLCHAINS_LINKER_COMMAND
 Comando del enlazador
 TOOLCHAINS_LINKER_C_OPTIONS
@@ -3211,9 +3211,9 @@ Argumentos para el enlazado C
 TOOLCHAINS_LINKER_CPP_OPTIONS
 Argumentos para el enlazado C++
 TOOLCHAINS_DYNAMIC_LIB_LINKER
-Comando para enlazar libs. din·micas
+Comando para enlazar libs. din√°micas
 TOOLCHAINS_STATIC_LIB_LINKER
-Comando para enlazar libs. est·ticas
+Comando para enlazar libs. est√°ticas
 TOOLCHAINS_ARGUMENT_NAME
 Nombre (${ARG<{1}>})
 TOOLCHAINS_ARGUMENT_DEFAULT
@@ -3255,7 +3255,7 @@ El archivo incluido <{1}> tenia fecha de modificacion en el futuro. Se reemplazo
 FILE_EXISTS_ASK_REPLACE
 El archivo \"<{1}>\" ya existe. Desea reemplazarlo?
 CONFIG_EXPLORER_PROBLEM
-No se ha definido el explorador de archivos a utilizar\nPuede configurar el mismo en la pestaÒa \"Rutas 2\" del\ncuadro de Preferencias (menu Archivo->Preferencias).
+No se ha definido el explorador de archivos a utilizar\nPuede configurar el mismo en la pesta√±a \"Rutas 2\" del\ncuadro de Preferencias (menu Archivo->Preferencias).
 CONFIG_EXPLORER
 Explorador de archivos
 MAINW_GRAPHVIZ_ERROR
@@ -3271,23 +3271,23 @@ Abrir salida completa
 VALGRIND_DELETE_FROM_TREE
 Eliminar Items
 VALGRIND_ADD_TO_SUPPRESSIONS
-Agregar supresiÛn
+Agregar supresi√≥n
 WXFBSETUP_CAPTION
 Configuracion wxFormBuilder
 WXFBSETUP_ACTIVATE
-Activar integraciÛn con wxFormBuilder
+Activar integraci√≥n con wxFormBuilder
 WXFBSETUP_AUTOUPDATE
-Regenerar proyectos wxFormBuilder autom·ticamente
+Regenerar proyectos wxFormBuilder autom√°ticamente
 WXFBSETUP_AUTOUPDATE_TEMP_DISABLED
 Deshabilitar temporalmente
 WXFBSETUP_UPDATE_CLASSES
 Crear/eliminar clases heredadas luego de regenerar
 WXFBSETUP_UPDATE_METHODS
-Actualizar clases heredadas autom·ticamente
+Actualizar clases heredadas autom√°ticamente
 WXFBSETUP_READONLY
 Marcar fuentes generados por wxfb como solo-lectura
 WXFBSETUP_HIDEONGOTO
-Ocultar mÈtodos y clases generadas por wxfb en el cuadro \"Ir a FunciÛn/Clase/MÈtodo\"
+Ocultar m√©todos y clases generadas por wxfb en el cuadro \"Ir a Funci√≥n/Clase/M√©todo\"
 WXFB_CAPTION_NEWCLASS
 wxFB - Generar Clase Heredada
 WXFB_CAPTION_UPDATE
@@ -3299,7 +3299,7 @@ Heredar Clase wxFormsBuilder
 WXFB_NO_WXFB_INHERITED_CLASSES
 No se encontraron clases heredadas a partir de las generadas por wxFormBuilder.
 WXFB_AUTOINHERIT_MESSAGE
-ZinjaI ha detectado una nueva clase (ventana, di·logo, panel, etc)\nen un archivo generado por wxFormBuilder. Puede generar ahora una \nherencia a partir de dicha clase. Introduzca el nombre de la nueva \nclase heradad para hacerlo, o presione cancelar en caso contrario.
+ZinjaI ha detectado una nueva clase (ventana, di√°logo, panel, etc)\nen un archivo generado por wxFormBuilder. Puede generar ahora una \nherencia a partir de dicha clase. Introduzca el nombre de la nueva \nclase heradad para hacerlo, o presione cancelar en caso contrario.
 WXFB_BASECLASS
 Clase base:
 WXFB_INHERITEDCLASS
@@ -3327,7 +3327,7 @@ insertar directorio del proyecto
 GENERAL_POPUP_INSERT_PROJECT_BIN
 insertar ruta del ejecutable
 GENERAL_POPUP_INSERT_ARGS
-argumentos para la ejecuciÛn
+argumentos para la ejecuci√≥n
 GENERAL_POPUP_INSERT_CURRENT_FILE
 insertar archivo actual
 GENERAL_POPUP_INSERT_CURRENT_DIR
@@ -3335,7 +3335,7 @@ insertar directorio del archivo actual
 GENERAL_POPUP_INSERT_WORKDIR
 insertar el directorio de trabajo
 GENERAL_POPUP_INSERT_ZINJAI_DIR
-insertar el directorio de instalaciÛn de ZinjaI
+insertar el directorio de instalaci√≥n de ZinjaI
 GENERAL_POPUP_INSERT_BROWSER
 insertar comando del navegador
 GENERAL_POPUP_INSERT_SHELL_EXECUTE

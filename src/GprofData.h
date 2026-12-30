@@ -97,7 +97,7 @@ struct GprofData {
 					break;
 				}
 				if (s[0]=='[') {
-					// la linea de la propia función del nodo
+					// la linea de la propia funciÃ³n del nodo
 					string vals[5];
 					cut(s,vals,5);
 					string who=vals[4];

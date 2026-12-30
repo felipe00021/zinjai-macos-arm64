@@ -33,7 +33,7 @@
 #define ES_COMPOUT_LINKER_WARNING "Advertencia: "
 
 
-#define ES_COMPOUT_COMPILATION_TERMINATED "compilación terminada."
+#define ES_COMPOUT_COMPILATION_TERMINATED "compilaciÃ³n terminada."
 #define ES_COMPOUT_REQUIRED_FROM      " se requiere desde "
 #define ES_COMPOUT_REQUIRED_FROM_HERE " se requiere desde aqu"
 //#define ES_COMPOUT__NSTANTIATED_FROM "nstantiated from "
@@ -41,7 +41,7 @@
 #define ES_COMPOUT_AT_THIS_POINT_IN_FILE ": en este punto en el fichero"
 #define ES_COMPOUT_WITHIN_THIS_CONTEXT ": en este contexto"
 #define ES_COMPOUT_NOTE ": nota: "
-#define ES_COMPOUT_IN_FILE_INCLUDED_FROM "En el fichero incluído de "
+#define ES_COMPOUT_IN_FILE_INCLUDED_FROM "En el fichero incluÃ­do de "
 //#define ES_COMPOUT_WARNING ": aviso: "
 //#define ES_COMPOUT_IN_PASSING_ARGUMENT ": en el paso del argumento"
 //#define ES_COMPOUT_FORWARD_DECLARATION_OF ": forward declaration of "

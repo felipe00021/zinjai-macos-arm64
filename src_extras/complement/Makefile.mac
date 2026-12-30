@@ -1,22 +1,27 @@
 WX_CONFIG=wx-config
-GPP=g++
-CXXFLAGS=-O2 -std=c++14 `${WX_CONFIG} --cxxflags`
-LDFLAGS=`${WX_CONFIG} --libs`
+GPP=clang++
+CXXFLAGS=-O2 -std=c++14 $(shell ${WX_CONFIG} --cxxflags)
+LDFLAGS=$(shell ${WX_CONFIG} --libs)
 OBJS_DIR=../../temp/complement/release.mac
 
 all: ../../bin/complement.bin ../../bin/complement_wrap.bin
 
 include Makefile.common
 
+${OBJS}: | ${OBJS_DIR}
+
 clean:
-	rm -rf ${OBJS} ../../bin/complement.bin ../../bin/complement_wrap.bin
+	rm -rf ${OBJS_DIR} ../../bin/complement.bin ../../bin/complement_wrap.bin
 	rm -f core
 
-../../bin/complement.bin: ${OBJS_DIR} ${OBJS}
+../../bin/complement.bin: ${OBJS} | ../../bin
 	${GPP} ${OBJS} ${LDFLAGS} -o $@
 
-../../bin/complement_wrap.bin: complement_wrap.cpp
-	${GPP} complement_wrap.cpp -O2 -o $@
+../../bin/complement_wrap.bin: complement_wrap.cpp | ../../bin
+	${GPP} complement_wrap.cpp -O2 -std=c++14 -o $@
 
 ${OBJS_DIR}:
-	mkdir ${OBJS_DIR}
+	mkdir -p ${OBJS_DIR}
+
+../../bin:
+	mkdir -p ../../bin

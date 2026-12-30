@@ -1,6 +1,7 @@
 #include <fstream>
 #include <cstring>
-#ifdef __APPLE__
+#include <wx/version.h>
+#if defined(__APPLE__) && !wxCHECK_VERSION(3, 0, 0)
 #	include <wx/strconv.h>
 wxCSConv cscUTF8("utf8");
 wxCSConv cscMAC("MAC");
@@ -145,7 +146,7 @@ void try_to_load_language( ) {
 	if (LANGERR_OK!=load_language(DIR_PLUS_FILE("lang",config->Init.language_file).c_str(),config->GetUserConfigPath("lang_cache").c_str())) {
 		if (g_splash) g_splash->Hide(); // en window, si el splash esta visible, la llamada a ShowModal revienta
 		mxMessageDialog(nullptr,"No se pudo cargar el diccionario del idioma seleccionado.\n"
-						"El sistema utilizar· el predeterminado (espaÒol).\n\n"
+						"El sistema utilizar√° el predeterminado (espa√±ol).\n\n"
 						"Could not load language file. System will use default (spanish)."
 						).IconWarning().Run();
 	}

@@ -35,7 +35,7 @@ Valgrind isn't present in your syste or its path isn't correctly defined\nin Zin
 MAINW_CPPCHECK_MISSING
 CppCheck isn't present in your system or its path isn't correctly defined\nin ZinjaI's settings. To download Doxygen go to http://cppcheck.sourceforge.net.\nIf it is already installed, check the path in "Paths 2" tab in\nPreference's dialog (from "File" menu).
 CONFIG_MAC_DEADKEYS_PROBLEM_QUESTION
-Do you use Alt Gr plus the keys rigth to 'P' and 'Ã' for\ninserting '[' and '{' symbols (Spanish-ISO keyboard)?\n\nNote: if you experience problems with your keyboard later,\nyou'll be able to change this setting from Preferences diagog.
+Do you use Alt Gr plus the keys rigth to 'P' and 'ÃÂ' for\ninserting '[' and '{' symbols (Spanish-ISO keyboard)?\n\nNote: if you experience problems with your keyboard later,\nyou'll be able to change this setting from Preferences diagog.
 CONFIG_APTGET_BUILD_ESSENTIAL
 Try to install it now.
 CONFIG_GOTO_PACKAGE_WEBSITE
@@ -1353,7 +1353,7 @@ If you have already downloaded the\ncomplement file (a .zcp file):
 COMPLEMENTS_INSTRUCCIONS_DOWNLOAD
 If you have not yet downloaded this file:
 COMPLEMENTS_SUDO_WARNING
-ZinjaI is installed in a directory where your user cannot write.\nIn order to continue with the installation, a confirmation and/or\nroot password will be requested. �Continue?
+ZinjaI is installed in a directory where your user cannot write.\nIn order to continue with the installation, a confirmation and/or\nroot password will be requested. ¿Continue?
 CPPCHECK_CONFIG_CAPTION
 CppCheck Settings
 CPPCHECK_COPY_FROM_CONFIG

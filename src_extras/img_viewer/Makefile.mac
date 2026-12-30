@@ -1,19 +1,24 @@
 WX_CONFIG=wx-config
-GPP=g++
-CXXFLAGS=-O2 -std=c++14 `${WX_CONFIG} --cxxflags`
-LDFLAGS=`${WX_CONFIG} --libs`
+GPP=clang++
+CXXFLAGS=-O2 -std=c++14 $(shell ${WX_CONFIG} --cxxflags)
+LDFLAGS=$(shell ${WX_CONFIG} --libs)
 OBJS_DIR=../../temp/img_viewer/release.mac
 
 all: ../../bin/img_viewer.bin
 
 include Makefile.common
 
+${OBJS}: | ${OBJS_DIR}
+
 clean:
-	rm -rf ${OBJS} ../../bin/img_viewer.bin
+	rm -rf ${OBJS_DIR} ../../bin/img_viewer.bin
 	rm -f core
 
-../../bin/img_viewer.bin: ${OBJS_DIR} ${OBJS}
+../../bin/img_viewer.bin: ${OBJS} | ../../bin
 	${GPP} ${OBJS} ${LDFLAGS} -o $@
 
 ${OBJS_DIR}:
-	mkdir ${OBJS_DIR}
+	mkdir -p ${OBJS_DIR}
+
+../../bin:
+	mkdir -p ../../bin
