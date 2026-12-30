@@ -7,7 +7,7 @@ mxSourceBase::mxSourceBase (wxWindow * parent)
 	: wxStyledTextCtrl (parent, wxID_ANY, wxDefaultPosition, wxDefaultSize, wxSUNKEN_BORDER|wxVSCROLL)
 {
 	wxStyledTextCtrl::Connect(wxEVT_MOUSEWHEEL,wxMouseEventHandler(mxSourceBase::OnMouseWheel),nullptr,this);
-	wxFont font (config->Styles.font_size, wxMODERN, wxNORMAL, wxNORMAL);
+	wxFont font (config->Styles.font_size, wxFONTFAMILY_MODERN, wxFONTSTYLE_NORMAL, wxFONTWEIGHT_NORMAL);
 	StyleSetFont (wxSTC_STYLE_DEFAULT, font);
 }
 

@@ -150,7 +150,7 @@ void NavigationHistory::Next() {
 #define STYLE_IS_COMMENT(s) (s==wxSTC_C_COMMENT || s==wxSTC_C_COMMENTLINE || s==wxSTC_C_COMMENTLINEDOC || s==wxSTC_C_COMMENTDOC || s==wxSTC_C_COMMENTDOCKEYWORD || s==wxSTC_C_COMMENTDOCKEYWORDERROR)
 #define STYLE_IS_KEYWORD(s) (s==wxSTC_C_WORD || s==wxSTC_C_WORD2)
 
-static const wxChar* s_reserved_keywords =
+static const char* s_reserved_keywords =
 	"and asm auto break case catch class const const_cast "
 	"continue default delete do dynamic_cast else enum explicit "
 	"export extern false for friend if goto inline "
@@ -159,10 +159,10 @@ static const wxChar* s_reserved_keywords =
 	"struct switch template this throw true try typedef typeid "
 	"typename union using virtual while xor "
 	"auto constexpr decltype static_assert final override noexcept nullptr"; // c++ 2011
-static const wxChar* s_types_keywords =
+static const char* s_types_keywords =
 	"bool char const double float int long mutable register "
 	"short signed static unsigned void volatile wchar_t";
-static const wxChar* s_doxygen_keywords =
+static const char* s_doxygen_keywords =
 	"a addindex addtogroup anchor arg attention author b brief bug c "
 	"class code date def defgroup deprecated dontinclude e em endcode "
 	"endhtmlonly endif endlatexonly endlink endverbatim enum example "

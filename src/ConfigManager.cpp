@@ -807,7 +807,7 @@ void ConfigManager::LoadDefaults(){
 	Styles.forced_dpi=0;
 	Styles.print_size=8;
 	Styles.font_size=10;
-	Styles.font_name=wxFont(10,wxMODERN,wxNORMAL,wxNORMAL).GetFaceName();
+	Styles.font_name=wxFont(10,wxFONTFAMILY_MODERN,wxFONTSTYLE_NORMAL,wxFONTWEIGHT_NORMAL).GetFaceName();
 	Init.colour_theme="default.zcs";
 	
 	Init.wrap_mode=1;

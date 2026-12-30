@@ -7,7 +7,14 @@ on:
 
 jobs:
   build:
-    runs-on: macos-26   # runner nativo Apple Silicon (arm64)
+    name: build (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # macos-26 = macOS 26 Tahoe (ARM64, GA)
+        # xcode-27 = macOS 27 Golden Gate (ARM64, latest)
+        os: [ macos-26, xcode-27 ]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -20,9 +27,9 @@ jobs:
           clang++ --version
           xcodebuild -version || true
 
-      - name: Instalar wxWidgets (Homebrew)
+      - name: Instalar dependencias (Homebrew)
         run: |
-          brew install wxwidgets
+          brew install wxwidgets dylibbundler
           wx-config --version
           wx-config --list
           wx-config --cxxflags
@@ -43,21 +50,27 @@ jobs:
           make -k -j"$NCPU" -f Makefile.mac -C src_extras 2>&1 | tee -a build.log || rc=1
           exit $rc
 
+      - name: Empaquetar ZinjaI.app y .dmg
+        id: package
+        if: steps.build.outcome == 'success'
+        run: |
+          chmod +x scripts/package-macos-app.sh
+          ./scripts/package-macos-app.sh
+
       - name: Subir log de compilación (siempre, haya fallado o no)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: build-log
+          name: build-log-${{ matrix.os }}
           path: build.log
 
-      - name: Subir binario si compiló
-        if: steps.build.outcome == 'success'
+      - name: Subir ZinjaI .dmg y .app si compiló
+        if: steps.package.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
-          name: zinjai-macos-arm64
+          name: zinjai-${{ matrix.os }}-arm64
           path: |
-            zinjai
-            bin/
+            dist/*.dmg
 
       - name: Fallar el job si la compilación falló
         if: steps.build.outcome == 'failure'

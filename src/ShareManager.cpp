@@ -219,7 +219,7 @@ void ShareManager::OnSocketEvent(wxSocketEvent *event) {
 			index_client->Write("l",1);
 		} else if (event->GetSocketEvent()==wxSOCKET_INPUT) {
 			int n=0;
-			wxChar buf[26];
+			char buf[26];
 			if (list_tot==-1) {
 				while (n<25) {
 					index_client->Read(buf+n,1);
@@ -229,7 +229,7 @@ void ShareManager::OnSocketEvent(wxSocketEvent *event) {
 					buf[n]='\0';
 					wxString(buf).ToLong(&(list_tot));
 					if (list_tot>0) {
-						list_buf=new wxChar[256*list_tot];
+						list_buf=new char[256*list_tot];
 					}
 					list_rec=list_count=list_last=0;
 				}
@@ -284,7 +284,7 @@ void ShareManager::OnSocketEvent(wxSocketEvent *event) {
 		} else if (event->GetSocketEvent()==wxSOCKET_INPUT) { // if comes a piece of source
 			int n=0;
 			if (it->second.len==-1) { // if that's the first message, get the source len
-				wxChar buf[25]="a";
+				char buf[25]="a";
 				while (n<25) {
 					sock->Read(buf+n,1);
 					if (buf[n++]==' ') break;
@@ -299,7 +299,7 @@ void ShareManager::OnSocketEvent(wxSocketEvent *event) {
 					sock->Destroy();
 					return;
 				} else {
-					it->second.source = new wxChar[it->second.len+255];
+					it->second.source = new char[it->second.len+255];
 				}
 			}
 			// now get source text
@@ -331,7 +331,7 @@ void ShareManager::OnSocketEvent(wxSocketEvent *event) {
 		if (event->GetSocketEvent()==wxSOCKET_INPUT) { // if ask for something
 			
 			// read the request
-			wxChar buf[256]="";
+			char buf[256]="";
 			event->GetSocket()->Read(buf,255);
 			HashStringSource it;
 			

@@ -31,6 +31,7 @@ MA 02111-1307, USA.
  * by dbimp.
  */
 
+#include <ctype.h>
 #include "parser.h"
 
 //#include <tcl.h>

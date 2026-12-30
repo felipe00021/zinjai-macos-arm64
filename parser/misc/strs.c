@@ -24,6 +24,9 @@ MA 02111-1307, USA.
 */
 
 //#include "tcl.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
 /* See sn.h for definitions of PAF_FILE -> PAF_SYMBOL_TYPE_MAX */
 static char *SN_symbol_types[] = {

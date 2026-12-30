@@ -48,7 +48,7 @@ mxFlowCanvas::mxFlowCanvas(wxWindow *parent, mxSource *src) : wxScrolledWindow (
 	font = new wxFont(10,wxFONTFAMILY_TELETYPE,wxFONTSTYLE_NORMAL,wxFONTWEIGHT_NORMAL,false);
 	SetBackgroundColour(*wxWHITE);
 	dc->SetFont(*font);
-	dc->SetBackgroundMode(wxTRANSPARENT);
+	dc->SetBackgroundMode(wxBRUSHSTYLE_TRANSPARENT);
     dc->SetTextBackground(*wxWHITE);
     dc->SetTextForeground(*wxBLACK);
 	int r1=0,r2=0;
@@ -721,7 +721,7 @@ void mxFlowCanvas::OnPaint (wxPaintEvent &event) {
 	dc.SetUserScale(scale,scale);
 	dc.Clear();
 	dc.SetFont(*font);
-	dc.SetBackgroundMode(wxTRANSPARENT);
+	dc.SetBackgroundMode(wxBRUSHSTYLE_TRANSPARENT);
     dc.SetTextBackground(*wxWHITE);
 	if (scale*(draw.izquierda+draw.derecha+2*FC_MARGIN_BETWEEN)<w)
 		Draw(dc,draw,int((w/2+(draw.izquierda-(draw.izquierda+draw.derecha)/2))/scale),FC_MARGIN_BETWEEN  /*draw.alto+FC_MARGIN_BETWEEN*/ );

@@ -73,7 +73,7 @@ void mxCalltip::OnPaint (wxPaintEvent & event) {
 }
 
 void mxCalltip::ShowCommon (wxString text) {
-	my_font = wxFont(config->Styles.font_size+parent->GetZoom(), wxMODERN, wxNORMAL, wxNORMAL,false,config->Styles.font_name);
+	my_font = wxFont(config->Styles.font_size+parent->GetZoom(), wxFONTFAMILY_MODERN, wxFONTSTYLE_NORMAL, wxFONTWEIGHT_NORMAL,false,config->Styles.font_name);
 	entries.Clear();
 	int p = text.Index('\n');
 	while (p!=wxNOT_FOUND) {

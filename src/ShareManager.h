@@ -12,7 +12,7 @@ class mxOpenSharedWindow;
 
 //! for receiving sources
 struct share_conection_c {
-	wxChar *source; ///< the source itself as plain text
+	char *source; ///< the source itself as plain text
 	wxString name; ///< nombre para mostrar en la pestaña del notebook
 	long int len; ///< how long is the source text (-1 means len is still unknown)
 	long int count; ///< how much has we already receive 
@@ -38,7 +38,7 @@ private:
 	wxSocketClient *index_client; ///< for getting other's lists
 	bool index_is_waiting; ///< to know if there's an index_client waiting
 	wxControlWithItems *my_list; ///< source's list in mxOpenSharedWindow
-	wxChar *list_buf; ///< aux for getting other's lists (for socket->Read())
+	char *list_buf; ///< aux for getting other's lists (for socket->Read())
 	int list_count;///< aux for getting other's lists (how many bytes have we already received in list_buf)
 	int list_last; ///< aux for getting other's lists (where ends the last received source name in list_buf)
 	long int list_tot; ///< aux for getting other's lists (how many source's names should we receive)  

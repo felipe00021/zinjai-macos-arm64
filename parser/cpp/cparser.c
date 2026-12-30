@@ -37,6 +37,7 @@ MA 02111-1307, USA.
 #undef PRINT_TOKEN_LIST
 
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 //#include <tcl.h>
 #include <ctype.h>
@@ -45,6 +46,9 @@ MA 02111-1307, USA.
 #include "longstr.h"
 #include "cpdefines.h"
 #include "sn.h"
+#include "parser.h"
+
+extern int f_ReadFile(int fd);
 
 #define null_safe(x) ((x)==0?"":(x))
 #define False 0
